@@ -105,3 +105,9 @@ Use `store=edge` for Edge. After a timeout or unexpected response, check the das
 The original icon source is [artwork/unread-badge.svg](artwork/unread-badge.svg). Run `./scripts/render-icons.sh` with `rsvg-convert` from librsvg installed to regenerate the PNGs.
 
 Store listings use separate artwork. Update descriptions, logos and screenshots in both dashboards. Use [the 300 px logo](icons/unread-badge-300.png) for Edge Add-ons and [the 128 px icon](icons/unread-badge-128.png) for the Chrome Web Store. The legacy `submit-to-stores.sh` script is outside the GitHub Actions release process.
+
+## GitHub Releases
+
+[GitHub Release](.github/workflows/release.yml) runs separately from store deployments. Push a signed version tag on a signed commit from main to create a public release with the tested ZIP, its SHA-256 checksum and the signed tag message. Keep the tag message suitable for publication.
+
+For an existing signed tag without a release, run **GitHub Release** manually from **main** and enter the tag name. This leaves store drafts untouched. The release job verifies the artifact and remote tag before publishing. It does not replace existing releases or use store credentials.

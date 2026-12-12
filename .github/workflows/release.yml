@@ -1,0 +1,110 @@
+name: GitHub Release
+run-name: GitHub Release ${{ inputs.tag || github.ref_name }}
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing signed tag (vX.Y.Z)
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency: github-release-${{ inputs.tag || github.ref_name }}
+
+jobs:
+  build:
+    if: >-
+      github.repository == 'holdenger/Outlook-Unread-Badge' &&
+      github.actor == 'holdenger' && github.triggering_actor == 'holdenger' &&
+      ((github.event_name == 'push' && github.ref_type == 'tag' && !github.event.deleted && !github.event.forced) ||
+       (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      tag: ${{ steps.verify.outputs.tag }}
+      object: ${{ steps.verify.outputs.object }}
+      digest: ${{ steps.package.outputs.digest }}
+      artifact: ${{ steps.save.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify the tag against the trusted key on main
+        id: verify
+        env:
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+          ref="refs/tags/$TAG"
+          sha=$(git rev-parse "$ref^{commit}")
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            [[ "$sha" == "$GITHUB_SHA" ]]
+          fi
+          git -c gpg.ssh.allowedSignersFile="$PWD/.github/allowed-signers" verify-tag "$ref"
+          git -c gpg.ssh.allowedSignersFile="$PWD/.github/allowed-signers" verify-commit "$sha"
+          git merge-base --is-ancestor "$sha" origin/main
+          cp scripts/verify-release.sh "$RUNNER_TEMP/verify-release.sh"
+          git switch --detach "$sha"
+          GITHUB_REF="$ref" GITHUB_SHA="$sha" MODE=upload STORE=both REVIEWED_UPLOAD='' \
+            bash "$RUNNER_TEMP/verify-release.sh"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "object=$(git rev-parse "$ref")" >> "$GITHUB_OUTPUT"
+      - name: Test and package the signed source
+        id: package
+        env:
+          TAG: ${{ steps.verify.outputs.tag }}
+        run: |
+          python3 scripts/validate-extension.py
+          node --test scripts/*.test.mjs
+          bash scripts/test-release.sh
+          python3 scripts/package-extension.py "$TAG" "$RUNNER_TEMP/extension.zip"
+          echo "digest=$(sha256sum "$RUNNER_TEMP/extension.zip" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        id: save
+        with:
+          name: release-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/extension.zip
+          if-no-files-found: error
+          retention-days: 7
+
+  release:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          artifact-ids: ${{ needs.build.outputs.artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/package
+      - name: Publish the verified ZIP without replacing an existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ needs.build.outputs.tag }}
+          OBJECT: ${{ needs.build.outputs.object }}
+          DIGEST: ${{ needs.build.outputs.digest }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ && "$DIGEST" =~ ^[0-9a-f]{64}$ ]] || exit 1
+          cd "$RUNNER_TEMP/package"
+          echo "$DIGEST  extension.zip" | sha256sum --check
+          asset="unread-badge-${TAG#v}.zip"
+          mv extension.zip "$asset"
+          [[ "$(gh api "repos/$GH_REPO/git/ref/tags/$TAG" --jq .object.sha)" == "$OBJECT" ]]
+          gh api "repos/$GH_REPO/git/tags/$OBJECT" --jq .message | sed '/^-----BEGIN SSH SIGNATURE-----/,$d' > notes.md
+          printf '\n## Installation\n\nDownload **%s** and extract it. In Edge or Chrome, enable Developer mode on the extensions page and select **Load unpacked**. Choose the folder containing `manifest.json`.\n\nFor an existing unpacked installation, replace the files in the same folder, click **Reload** and refresh Outlook. On Windows, enable the app icon badge in quick settings.\n\n**SHA-256** `%s`\n' "$asset" "$DIGEST" >> notes.md
+          gh release create "$TAG" "$asset" --verify-tag --title "Unread Badge for Outlook $TAG" --notes-file notes.md
+          gh api "repos/$GH_REPO/releases/tags/$TAG" | jq -e --arg file "$asset" --arg digest "sha256:$DIGEST" \
+            'select(.draft == false and any(.assets[]; .name == $file and .digest == $digest)) | .html_url'
