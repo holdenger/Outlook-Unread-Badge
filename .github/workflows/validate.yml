@@ -18,3 +18,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/validate-extension.py
+      - run: node --test scripts/check-stores.test.mjs

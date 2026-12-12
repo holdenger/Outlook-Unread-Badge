@@ -1,0 +1,71 @@
+name: Check store access
+
+on:
+  push:
+    tags: ['v*.*.*-store-check.*']
+  workflow_dispatch:
+    inputs:
+      edge_upload_id:
+        description: Optional ID from a previous Edge API package upload for a read-only status check
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  chrome:
+    if: &allowed >-
+      github.repository == 'holdenger/Outlook-Unread-Badge' &&
+      github.actor == 'holdenger' && github.triggering_actor == 'holdenger' &&
+      github.ref_type == 'tag' && startsWith(github.ref_name, 'v') &&
+      contains(github.ref_name, '-store-check.')
+    name: Chrome Web Store read-only status
+    environment: chrome-production
+    permissions:
+      contents: read
+      id-token: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      STORE: chrome
+    steps: &check
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install verified 1Password CLI
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --proto '=https' --location --fail --silent --show-error --retry 2 --max-time 60 \
+            https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_linux_amd64_v2.43.0.zip -o op.zip
+          echo 'bf8618bc435d44f024459f31c7e6c55f7497dcc4f05caf0168c59edd1facc751  op.zip' | sha256sum --check
+          unzip -q op.zip op
+          chmod 700 op
+
+      - name: Run store check without uploading or submitting
+        shell: bash
+        env:
+          OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+          OP_ENVIRONMENT_ID: ${{ vars.OP_ENVIRONMENT_ID }}
+        run: |
+          set -euo pipefail
+          : "${OP_SERVICE_ACCOUNT_TOKEN:?Missing 1Password service token}"
+          : "${OP_ENVIRONMENT_ID:?Missing 1Password Environment ID}"
+          "$RUNNER_TEMP/op" run --environment "$OP_ENVIRONMENT_ID" -- \
+            env -u OP_SERVICE_ACCOUNT_TOKEN node scripts/check-stores.mjs "$STORE" "${EDGE_UPLOAD_ID:-}" 2>/dev/null || {
+              echo "::error::Store check failed. If no check started, verify 1Password access."
+              exit 1
+            }
+
+  edge:
+    if: *allowed
+    name: Edge configuration and optional upload status
+    environment: edge-production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      STORE: edge
+      EDGE_UPLOAD_ID: ${{ inputs.edge_upload_id }}
+    steps: *check

@@ -56,6 +56,15 @@ Either way, the browser asks for permission for `outlook.cloud.microsoft.mcas.ms
 
 ![Custom rule to exclude a folder](screenshots/folder-rules.png)
 
+## Checking store access
+
+Push a signed test tag such as `v0.2.2-store-check.1` as `holdenger` and review each environment in [Check store access](.github/workflows/check-stores.yml). The jobs load the respective 1Password Environment only after approval. They never upload packages or submit changes.
+
+- Chrome uses GitHub OIDC and Google Workload Identity Federation to request a short-lived, read-only token and fetch the configured item's status.
+- Edge checks the configured identifiers, key presence and expiry date. This alone cannot confirm the key works. To check authentication, manually run the workflow on a test tag with the operation ID from an earlier Edge API package upload.
+
+Run `node --test scripts/check-stores.test.mjs` to test both paths offline with simulated responses.
+
 ## Extension artwork
 
 The original icon source is [artwork/unread-badge.svg](artwork/unread-badge.svg). Run `./scripts/render-icons.sh` with `rsvg-convert` from librsvg installed to regenerate the PNGs.
