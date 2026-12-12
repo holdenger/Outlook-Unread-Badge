@@ -5,12 +5,14 @@
   const BADGE_REASSERT_MS = 12000;
   const settingsStore = globalThis.OutlookUnreadBadgeSettings;
 
+  // Outlook builds use different Fluent font code points for the same
+  // filled/regular icon pair. Match complete pairs, independent of locale.
   const BUILT_IN_EXCLUSIONS = [
-    { id: "drafts", signature: "" },
-    { id: "deleted", signature: "" },
-    { id: "junk", signature: "" },
-    { id: "sent", signature: "" },
-    { id: "archive", signature: "" }
+    { id: "drafts", signatures: ["\uE7BE\uE7BF", "\uE7DC\uE7DD"] },
+    { id: "deleted", signatures: ["\uE65E\uE65F", "\uE66C\uE66D"] },
+    { id: "junk", signatures: ["\uE8EC\uE8ED", "\uE914\uE915"] },
+    { id: "sent", signatures: ["\uEF98\uEF99", "\uEFF6\uEFF7"] },
+    { id: "archive", signatures: ["\uE080\uE081", "\uE084\uE085"] }
   ];
   const DEFAULT_BUILTIN_RULE_STATE = Object.freeze(settingsStore.defaultBuiltInRuleState());
 
@@ -72,7 +74,7 @@
 
   function isDefaultExcludedFolder(item) {
     const iconSignature = getIconSignature(item);
-    const match = BUILT_IN_EXCLUSIONS.find((rule) => rule.signature === iconSignature);
+    const match = BUILT_IN_EXCLUSIONS.find((rule) => rule.signatures.includes(iconSignature));
     if (!match) return false;
     return builtInRuleState[match.id] !== false;
   }

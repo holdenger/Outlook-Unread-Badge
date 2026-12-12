@@ -4,6 +4,8 @@ This independent Chromium extension counts unread messages in Microsoft Outlook 
 
 This extension is not affiliated with or endorsed by Microsoft. Microsoft and Outlook are trademarks of the Microsoft group of companies.
 
+![Outlook browser tab showing three unread messages](screenshots/tab-title.png)
+
 ## How it works
 
 - `content.js` sums unread counts from folders listed under `Favorites`.
@@ -39,6 +41,8 @@ Either way, the browser asks for permission for `outlook.cloud.microsoft.mcas.ms
    - `edge://extensions` -> Unread Badge for Outlook -> **Extension options**
    - or `chrome://extensions` -> Unread Badge for Outlook -> **Extension options**
 
+After updating an unpacked copy, click **Reload** on the **Unread Badge for Outlook** card in your browser's extensions page. Then refresh each open Outlook tab or reopen the installed web app. Keep only one copy of the extension enabled in the same profile.
+
 ## Notes
 
 - This sets the **PWA app icon badge** (Dock/taskbar), not the extension toolbar badge.
@@ -50,7 +54,20 @@ Either way, the browser asks for permission for `outlook.cloud.microsoft.mcas.ms
 
 ## Screenshots
 
+| macOS Dock | Windows taskbar |
+| --- | --- |
+| ![Outlook web app with a badge showing three unread messages in the Dock](screenshots/macos-dock.png) | ![Outlook web app with a badge showing six unread messages on the taskbar](screenshots/windows-taskbar.png) |
+
+On Windows, turn on the app icon badge in quick settings to see the count on the taskbar.
+
 ![Quick settings for the tab title and app icon](screenshots/quick-settings.png)
+
+<details>
+<summary>Quick settings in Slovak (shown in version 0.2.2)</summary>
+
+<img src="screenshots/quick-settings-sk.png" alt="Rýchle nastavenia počítadla v názve stránky a na ikone aplikácie" width="320">
+
+</details>
 
 ![Built-in folder exclusions](screenshots/exclusions.png)
 
@@ -63,7 +80,7 @@ Push a signed test tag such as `v0.2.2-store-check.1` as `holdenger` and review 
 - Chrome uses GitHub OIDC and Google Workload Identity Federation to request a short-lived, read-only token and fetch the configured item's status.
 - Edge checks the configured identifiers, key presence and expiry date. This alone cannot confirm the key works. To check authentication, manually run the workflow on a test tag with the operation ID from an earlier Edge API package upload.
 
-Run `node --test scripts/*.test.mjs` and `bash scripts/test-release.sh` to exercise the API clients and release rules offline with simulated responses. Run `python3 scripts/package-extension.py` to validate packaging in memory.
+Run `node --test scripts/*.test.mjs` and `bash scripts/test-release.sh` to test Favorites counting, the API clients and release rules offline. Run `python3 scripts/package-extension.py` to validate packaging in memory.
 
 ## Uploading and submitting store updates
 
