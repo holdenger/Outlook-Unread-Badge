@@ -118,7 +118,7 @@ VERSION="$(python3 -c "import json; print(json.load(open('$SRC_DIR/manifest.json
   || die "Version mismatch: manifest says ${VERSION}, release tag is ${TAG}. Fix the release first."
 
 DIST_DIR="$(cd "$(dirname "$0")/.." && pwd)/dist"
-ZIP_PATH="${DIST_DIR}/outlook-unread-badge-${TAG}.zip"
+ZIP_PATH="${DIST_DIR}/unread-badge-for-outlook-${TAG}.zip"
 mkdir -p "$DIST_DIR"
 rm -f "$ZIP_PATH"
 

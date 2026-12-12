@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Visar antal olästa e-postmeddelanden på ikonen för den installerade Outlook-appen med hjälp av Badging API."
+    "message": "Visar antalet olästa meddelanden från Outlook på webben i flikens titel och på den installerade webbappens ikon."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Det här oberoende tillägget har ingen koppling till Microsoft och är inte godkänt av Microsoft."
   },
   "popupQuickSettings": {
     "message": "Snabbinställningar"
@@ -21,10 +15,7 @@
     "message": "Hantera regler och inställningar"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Inställningar"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Inställningar"
   },
   "optionsDisclaimerHeading": {
     "message": "Information"

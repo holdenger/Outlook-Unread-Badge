@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Kuvab lugemata e-kirjade arvu installitud Outlooki rakenduse ikoonil, kasutades Badging API-t."
+    "message": "Kuvab Outlooki veebiversiooni lugemata kirjade arvu vahekaardi pealkirjas ja installitud veebirakenduse ikoonil."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "See sõltumatu laiendus ei ole Microsoftiga seotud ega Microsofti heaks kiidetud."
   },
   "popupQuickSettings": {
     "message": "Kiirseaded"
@@ -21,10 +15,7 @@
     "message": "Halda reegleid ja seadeid"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Seaded"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Seaded"
   },
   "optionsDisclaimerHeading": {
     "message": "Märkus"

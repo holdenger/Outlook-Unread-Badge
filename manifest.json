@@ -2,13 +2,13 @@
   "manifest_version": 3,
   "default_locale": "en",
   "name": "__MSG_extName__",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "__MSG_extDescription__",
   "icons": {
-    "16": "icons/Outlook-Badge-16.png",
-    "32": "icons/Outlook-Badge-32.png",
-    "48": "icons/Outlook-Badge-48.png",
-    "128": "icons/Outlook-Badge-128.png"
+    "16": "icons/unread-badge-16.png",
+    "32": "icons/unread-badge-32.png",
+    "48": "icons/unread-badge-48.png",
+    "128": "icons/unread-badge-128.png"
   },
   "permissions": [
     "storage",
@@ -51,10 +51,10 @@
   ],
   "action": {
     "default_icon": {
-      "16": "icons/Outlook-Badge-16.png",
-      "32": "icons/Outlook-Badge-32.png"
+      "16": "icons/unread-badge-16.png",
+      "32": "icons/unread-badge-32.png"
     },
-    "default_title": "__MSG_actionDefaultTitle__",
+    "default_title": "__MSG_extName__",
     "default_popup": "popup.html"
   }
 }

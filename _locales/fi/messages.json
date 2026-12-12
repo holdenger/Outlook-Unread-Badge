@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Näyttää lukemattomien sähköpostien määrän asennetun Outlook-sovelluksen kuvakkeessa Badging API:n avulla."
+    "message": "Näyttää Outlookin verkkoversion lukemattomien viestien määrän välilehden otsikossa ja asennetun verkkosovelluksen kuvakkeessa."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Tämä itsenäinen laajennus ei liity Microsoftiin eikä ole Microsoftin hyväksymä."
   },
   "popupQuickSettings": {
     "message": "Pika-asetukset"
@@ -21,10 +15,7 @@
     "message": "Hallitse sääntöjä ja asetuksia"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Asetukset"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Asetukset"
   },
   "optionsDisclaimerHeading": {
     "message": "Huomautus"

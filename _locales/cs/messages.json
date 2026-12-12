@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Nastaví počet nepřečtených e-mailů na ikoně nainstalované aplikace Outlook pomocí Badging API."
+    "message": "Zobrazuje počet nepřečtených zpráv z Outlooku na webu v názvu karty a na ikoně nainstalované webové aplikace."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Toto nezávislé rozšíření není propojeno se společností Microsoft ani jí schváleno."
   },
   "popupQuickSettings": {
     "message": "Rychlá nastavení"
@@ -21,10 +15,7 @@
     "message": "Spravovat pravidla a nastavení"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Nastavení"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Nastavení"
   },
   "optionsDisclaimerHeading": {
     "message": "Upozornění"

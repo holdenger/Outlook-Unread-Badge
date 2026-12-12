@@ -1,6 +1,8 @@
-# Outlook Unread Badge (Chromium Extension)
+# Unread Badge for Outlook
 
-This extension reads unread email count from Outlook Web (`outlook.office.com` / `outlook.live.com` / `outlook.cloud.microsoft`) and updates the installed Outlook app icon badge using the Badging API. Work accounts routed through Microsoft Defender for Cloud Apps (`outlook.cloud.microsoft.mcas.ms`) are supported via an opt-in setting.
+This independent Chromium extension counts unread messages in Microsoft Outlook on the web (`outlook.office.com` / `outlook.live.com` / `outlook.cloud.microsoft`) and shows the count in the tab title and on the installed web app icon. Work accounts routed through Microsoft Defender for Cloud Apps (`outlook.cloud.microsoft.mcas.ms`) are supported via an opt-in setting.
+
+This extension is not affiliated with or endorsed by Microsoft. Microsoft and Outlook are trademarks of the Microsoft group of companies.
 
 ## How it works
 
@@ -34,8 +36,8 @@ Either way, the browser asks for permission for `outlook.cloud.microsoft.mcas.ms
 4. Select this folder.
 5. Open Outlook PWA (`outlook.office.com`) in your installed app window.
 6. Open extension settings and define custom folder rules if needed:
-   - `edge://extensions` -> Outlook Unread Badge -> **Extension options**
-   - or `chrome://extensions` -> Outlook Unread Badge -> **Extension options**
+   - `edge://extensions` -> Unread Badge for Outlook -> **Extension options**
+   - or `chrome://extensions` -> Unread Badge for Outlook -> **Extension options**
 
 ## Notes
 
@@ -48,14 +50,14 @@ Either way, the browser asks for permission for `outlook.cloud.microsoft.mcas.ms
 
 ## Screenshots
 
-![macOS](screenshots/outlook-unread-badge-macos.png)
+![Quick settings for the tab title and app icon](screenshots/quick-settings.png)
 
-![Windows](screenshots/outlook-unread-badge-windows.png)
+![Built-in folder exclusions](screenshots/exclusions.png)
 
-![Tab Title](screenshots/outlook-unread-badge-tabtitle.png)
+![Custom rule to exclude a folder](screenshots/folder-rules.png)
 
-![Settings 01](screenshots/outlook-unread-badge-settings-01.png)
+## Extension artwork
 
-![Settings 02](screenshots/outlook-unread-badge-settings-02.png)
+The original icon source is [artwork/unread-badge.svg](artwork/unread-badge.svg). Run `./scripts/render-icons.sh` with `rsvg-convert` from librsvg installed to regenerate the PNGs.
 
-![Settings 03](screenshots/outlook-unread-badge-settings-03.png)
+Store listings use separate artwork. When publishing, update the listing descriptions, logos and screenshots in both dashboards. The submission script only uploads the extension package from a published GitHub release. Use [the 300 px logo](icons/unread-badge-300.png) for Edge Add-ons and [the 128 px icon](icons/unread-badge-128.png) for the Chrome Web Store.

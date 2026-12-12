@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Показывает количество непрочитанных писем на значке установленного приложения Outlook с помощью Badging API."
+    "message": "Показывает число непрочитанных писем из веб-версии Outlook в заголовке вкладки и на значке установленного веб-приложения."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Это независимое расширение не связано с корпорацией Microsoft и не одобрено ею."
   },
   "popupQuickSettings": {
     "message": "Быстрые настройки"
@@ -21,10 +15,7 @@
     "message": "Управление правилами и настройками"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Настройки"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Настройки"
   },
   "optionsDisclaimerHeading": {
     "message": "Примечание"

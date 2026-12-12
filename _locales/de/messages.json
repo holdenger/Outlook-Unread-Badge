@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Zeigt die Anzahl ungelesener E-Mails mithilfe der Badging API auf dem Symbol der installierten Outlook-App an."
+    "message": "Zeigt die Anzahl ungelesener Nachrichten aus Outlook im Web im Tabtitel und auf dem Symbol der installierten Web-App an."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Diese unabhängige Erweiterung ist nicht mit Microsoft verbunden und wird von Microsoft nicht empfohlen."
   },
   "popupQuickSettings": {
     "message": "Schnelleinstellungen"
@@ -21,10 +15,7 @@
     "message": "Regeln & Einstellungen verwalten"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Einstellungen"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Einstellungen"
   },
   "optionsDisclaimerHeading": {
     "message": "Hinweis"

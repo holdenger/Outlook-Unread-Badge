@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Sets unread email count on the installed Outlook app icon using the Badging API."
+    "message": "Shows the unread count from Outlook on the web in the tab title and on the installed web app icon."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "This independent extension is not affiliated with or endorsed by Microsoft."
   },
   "popupQuickSettings": {
     "message": "Quick Settings"
@@ -21,10 +15,7 @@
     "message": "Manage Rules & Settings"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Settings"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Settings"
   },
   "optionsDisclaimerHeading": {
     "message": "Disclaimer"

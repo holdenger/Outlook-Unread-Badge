@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Prikaže število neprebranih e-poštnih sporočil na ikoni nameščene aplikacije Outlook z uporabo Badging API."
+    "message": "Prikaže število neprebranih sporočil iz Outlooka v spletu v naslovu zavihka in na ikoni nameščene spletne aplikacije."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Ta neodvisna razširitev ni povezana z družbo Microsoft in je ta ni odobrila."
   },
   "popupQuickSettings": {
     "message": "Hitre nastavitve"
@@ -21,10 +15,7 @@
     "message": "Upravljaj pravila in nastavitve"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Nastavitve"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Nastavitve"
   },
   "optionsDisclaimerHeading": {
     "message": "Opomba"

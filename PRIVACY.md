@@ -1,11 +1,11 @@
 # Privacy Policy
 
-**Outlook Unread Badge**
+**Unread Badge for Outlook**
 
-Last updated: 2026-07-10
+Last updated: 2026-12-12
 
 ## Summary
-Outlook Unread Badge does **not** collect, store, transmit, sell, or share personal data.
+Unread Badge for Outlook does **not** collect, store, transmit, sell, or share personal data.
 
 ## What the extension does
 The extension reads unread-count information from Outlook Web / Outlook PWA pages and uses it to:

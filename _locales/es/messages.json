@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Muestra el número de correos no leídos en el icono de la app de Outlook instalada usando la API de Badging."
+    "message": "Muestra el número de mensajes sin leer de Outlook en la web en el título de la pestaña y en el icono de la aplicación web instalada."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Esta extensión independiente no está afiliada a Microsoft ni cuenta con su respaldo."
   },
   "popupQuickSettings": {
     "message": "Ajustes rápidos"
@@ -21,10 +15,7 @@
     "message": "Administrar reglas y ajustes"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Configuración"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Configuración"
   },
   "optionsDisclaimerHeading": {
     "message": "Aviso"

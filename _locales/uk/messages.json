@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Показує кількість непрочитаних листів на значку встановленого застосунку Outlook за допомогою Badging API."
+    "message": "Показує кількість непрочитаних листів із вебверсії Outlook у заголовку вкладки та на піктограмі встановленого вебзастосунку."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Це незалежне розширення не пов’язане з корпорацією Microsoft і не схвалене нею."
   },
   "popupQuickSettings": {
     "message": "Швидкі налаштування"
@@ -21,10 +15,7 @@
     "message": "Керувати правилами та налаштуваннями"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Налаштування"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Налаштування"
   },
   "optionsDisclaimerHeading": {
     "message": "Примітка"

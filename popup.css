@@ -21,10 +21,20 @@ body {
 }
 
 h1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin: 0;
   font-size: 14px;
   font-weight: 600;
   margin-bottom: 4px;
+}
+
+h1::before {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background: url("icons/unread-badge-48.png") center / contain no-repeat;
 }
 
 .section-title {

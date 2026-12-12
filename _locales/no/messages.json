@@ -1,18 +1,12 @@
 {
   "extName": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook"
   },
   "extDescription": {
-    "message": "Viser antall uleste e-poster på ikonet til den installerte Outlook-appen ved hjelp av Badging API."
+    "message": "Viser antall uleste meldinger fra Outlook på nettet i fanetittelen og på ikonet til den installerte nettappen."
   },
-  "actionDefaultTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupTitle": {
-    "message": "Outlook Unread Badge"
-  },
-  "popupHeading": {
-    "message": "Outlook Unread Badge"
+  "independenceNotice": {
+    "message": "Denne uavhengige utvidelsen er ikke tilknyttet eller godkjent av Microsoft."
   },
   "popupQuickSettings": {
     "message": "Hurtiginnstillinger"
@@ -21,10 +15,7 @@
     "message": "Administrer regler og innstillinger"
   },
   "optionsTitle": {
-    "message": "Outlook Unread Badge - Innstillinger"
-  },
-  "optionsHeading": {
-    "message": "Outlook Unread Badge"
+    "message": "Unread Badge for Outlook - Innstillinger"
   },
   "optionsDisclaimerHeading": {
     "message": "Merknad"
