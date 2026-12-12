@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { check } from './check-stores.mjs'
+import { deploy } from './stores.mjs'
 
 const id = '11111111-2222-3333-4444-555555555555'
 const item = 'abcdefghijklmnopabcdefghijklmnop'
@@ -15,6 +16,10 @@ const chrome = {
 const edge = { EDGE_PRODUCT_ID: id, EDGE_CLIENT_ID: id, EDGE_API_KEY: secret, EDGE_API_KEY_EXPIRY: '2099-12-31' }
 
 function simulate(t, ...responses) {
+  return mockStore(t, true, ...responses)
+}
+
+function mockStore(t, expectLogs, ...responses) {
   const calls = []
   const logs = []
   t.mock.method(console, 'log', message => logs.push(message))
@@ -25,7 +30,7 @@ function simulate(t, ...responses) {
     return response instanceof Response ? response : Response.json(response)
   })
   t.after(() => {
-    assert.ok(logs.length)
+    assert.equal(logs.length > 0, expectLogs)
     assert.ok(!logs.join('').includes(secret))
   })
   return { calls, logs }
@@ -84,4 +89,75 @@ test('Edge only reads an existing upload and hides connection errors', async t =
     assert.equal(c.headers['X-ClientID'], id)
     assert.equal(c.redirect, 'error')
   }
+})
+
+const zip = Buffer.from('mock archive')
+const version = '0.2.2'
+const noWait = async () => {}
+const chromeStatus = { itemId: item }
+const accepted = () => new Response(null, { status: 202, headers: { Location: '/operations/' + id } })
+
+test('Chrome draft upload polls async status without submitting', async t => {
+  const { calls } = mockStore(t, false, ...credentials, chromeStatus,
+    { itemId: item, uploadState: 'IN_PROGRESS' },
+    { itemId: item, lastAsyncUploadState: 'SUCCEEDED' })
+  await deploy('chrome', 'upload', version, zip, chrome, noWait)
+  assert.deepEqual(JSON.parse(calls[2].body).scope, ['https://www.googleapis.com/auth/chromewebstore'])
+  assert.deepEqual(calls.slice(3).map(c => c.method), ['GET', 'POST', 'GET'])
+  assert.equal(calls[4].url.pathname, '/upload/v2/publishers/' + id + '/items/' + item + ':upload')
+  assert.equal(calls[4].body, zip)
+})
+
+test('Chrome rejects a mismatched version without retrying upload', async t => {
+  const { calls } = mockStore(t, false, ...credentials, chromeStatus,
+    { itemId: item, uploadState: 'SUCCEEDED', crxVersion: '0.2.1' })
+  await assert.rejects(deploy('chrome', 'upload', version, zip, chrome), /version/)
+  assert.equal(calls.length, 5)
+})
+
+test('Chrome stops when a submission is already staged', async t => {
+  const { calls } = mockStore(t, false, ...credentials, { itemId: item, submittedItemRevisionStatus: { state: 'STAGED' } })
+  await assert.rejects(deploy('chrome', 'submit', version, undefined, chrome), /already exists/)
+  assert.equal(calls.length, 4)
+})
+
+test('Chrome review has no upload, blocks on warnings and requires review', async t => {
+  const { calls } = mockStore(t, false, ...credentials, chromeStatus, { itemId: item, state: 'PENDING_REVIEW' })
+  await deploy('chrome', 'submit', version, undefined, chrome)
+  assert.equal(calls.length, 5)
+  assert.equal(calls[4].url.pathname, '/v2/publishers/' + id + '/items/' + item + ':publish')
+  assert.deepEqual(JSON.parse(calls[4].body), { publishType: 'DEFAULT_PUBLISH', skipReview: false, blockOnWarnings: true })
+})
+
+test('Edge waits for draft validation without sending a submission', async t => {
+  const { calls } = mockStore(t, false, accepted(), { id, status: 'InProgress' }, { id, status: 'Succeeded' })
+  await deploy('edge', 'upload', version, zip, edge, noWait)
+  assert.equal(calls[0].url.pathname, '/v1/products/' + id + '/submissions/draft/package')
+  assert.equal(calls[0].headers['Content-Type'], 'application/zip')
+  assert.equal(calls[0].body, zip)
+  assert.deepEqual(calls.map(c => c.method), ['POST', 'GET', 'GET'])
+  assert.equal(calls[2].url.pathname, calls[0].url.pathname + '/operations/' + id)
+})
+
+test('Edge submits only the existing draft and checks the submission operation', async t => {
+  const { calls } = mockStore(t, false, accepted(), { id, status: 'Succeeded' })
+  await deploy('edge', 'submit', version, undefined, edge, noWait)
+  assert.equal(calls[0].url.pathname, '/v1/products/' + id + '/submissions')
+  assert.match(calls[0].body, /Policy 2.2/)
+  assert.equal(calls[1].url.pathname, calls[0].url.pathname + '/operations/' + id)
+  assert.deepEqual(calls.map(c => c.method), ['POST', 'GET'])
+})
+
+test('Edge rejects a failed operation without displaying the store message', async t => {
+  const { calls } = mockStore(t, false, accepted(), { id, status: 'Failed', message: secret })
+  await assert.rejects(deploy('edge', 'upload', version, zip, edge, noWait), /Store operation failed/)
+  assert.equal(calls.length, 2)
+})
+
+test('Invalid modes, missing packages and mixed actions cannot call store APIs', async t => {
+  const fetchMock = t.mock.method(globalThis, 'fetch', () => { throw Error('unexpected request') })
+  for (const [mode, file] of [['submit', zip], ['upload', undefined], ['publish', undefined]]) {
+    await assert.rejects(deploy('chrome', mode, version, file, chrome), /Invalid operation/)
+  }
+  assert.equal(fetchMock.mock.callCount(), 0)
 })

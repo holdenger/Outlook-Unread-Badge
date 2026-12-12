@@ -63,10 +63,28 @@ Push a signed test tag such as `v0.2.2-store-check.1` as `holdenger` and review 
 - Chrome uses GitHub OIDC and Google Workload Identity Federation to request a short-lived, read-only token and fetch the configured item's status.
 - Edge checks the configured identifiers, key presence and expiry date. This alone cannot confirm the key works. To check authentication, manually run the workflow on a test tag with the operation ID from an earlier Edge API package upload.
 
-Run `node --test scripts/check-stores.test.mjs` to test both paths offline with simulated responses.
+Run `node --test scripts/*.test.mjs` and `bash scripts/test-release.sh` to exercise the API clients and release rules offline with simulated responses. Run `python3 scripts/package-extension.py` to validate packaging in memory.
+
+## Uploading and submitting store updates
+
+[Extension stores](.github/workflows/stores.yml) runs as `holdenger` on a signed version tag. Both protected GitHub environments require approval by `holdenger`. Each uses its own `OP_SERVICE_ACCOUNT_TOKEN` secret and `OP_ENVIRONMENT_ID` variable. The workflow loads store values from the respective 1Password Environment only in the approved step.
+
+1. Push a signed annotated tag such as `v0.2.2` on a signed main commit with the corresponding manifest version. The workflow checks both signatures against the [trusted public key](.github/allowed-signers), runs tests and packages only runtime files. It retains the package on GitHub for seven days.
+2. Approve the **upload** jobs for the desired stores. This can replace an existing draft. Each job verifies the package digest and waits for processing. The upload stops before review. Record the numeric workflow run ID from the run URL or job summary.
+3. Check the draft version, artwork, screenshots, localized descriptions and privacy settings in the store dashboard. The APIs act on the current draft. A previous successful upload cannot prove the dashboard still contains that version. Keep the draft unchanged between final inspection and approval.
+4. For **submit**, start a fresh manual run on the same tag for one store. Enter the reviewed upload run ID. The workflow verifies a successful upload job for that store, tag and commit. Approve the new deployment only when ready for certification and publication. Approval by the store can make the update public automatically.
+
+Example manual dispatches using GitHub CLI authenticated as `holdenger` follow. Run the first command only to upload a draft again. Run the second separately after inspecting that draft and replacing `UPLOAD_RUN_ID` with its run ID.
+
+```sh
+gh workflow run stores.yml --ref v0.2.2 -f operation=upload -f store=chrome
+gh workflow run stores.yml --ref v0.2.2 -f operation=submit -f store=chrome -f reviewed_upload=UPLOAD_RUN_ID
+```
+
+Use `store=edge` for Edge. After a timeout or unexpected response, check the dashboard before starting another run. The workflow never retries a store write automatically.
 
 ## Extension artwork
 
 The original icon source is [artwork/unread-badge.svg](artwork/unread-badge.svg). Run `./scripts/render-icons.sh` with `rsvg-convert` from librsvg installed to regenerate the PNGs.
 
-Store listings use separate artwork. When publishing, update the listing descriptions, logos and screenshots in both dashboards. The submission script only uploads the extension package from a published GitHub release. Use [the 300 px logo](icons/unread-badge-300.png) for Edge Add-ons and [the 128 px icon](icons/unread-badge-128.png) for the Chrome Web Store.
+Store listings use separate artwork. Update descriptions, logos and screenshots in both dashboards. Use [the 300 px logo](icons/unread-badge-300.png) for Edge Add-ons and [the 128 px icon](icons/unread-badge-128.png) for the Chrome Web Store. The legacy `submit-to-stores.sh` script is outside the GitHub Actions release process.

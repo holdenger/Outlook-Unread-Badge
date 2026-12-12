@@ -1,0 +1,133 @@
+name: Extension stores
+run-name: ${{ inputs.operation || 'upload' }} / ${{ inputs.store || 'both' }} / ${{ github.ref_name }}
+
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Upload draft or submit the existing draft for review
+        type: choice
+        options: [upload, submit]
+        default: upload
+        required: true
+      store:
+        description: Target store (both is only available for uploads)
+        type: choice
+        options: [chrome, edge, both]
+        required: true
+      reviewed_upload:
+        description: Submit only - after verifying the draft version and listing, enter the upload run ID
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+env:
+  MODE: ${{ inputs.operation || 'upload' }}
+  STORE: ${{ inputs.store || 'both' }}
+
+jobs:
+  prepare:
+    if: >-
+      github.repository == 'holdenger/Outlook-Unread-Badge' &&
+      github.actor == 'holdenger' && github.triggering_actor == 'holdenger' &&
+      github.ref_type == 'tag' && !github.event.deleted
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      actions: read
+    timeout-minutes: 5
+    outputs:
+      digest: ${{ steps.package.outputs.digest }}
+      artifact: ${{ steps.save.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify signed release and reviewed upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REVIEWED_UPLOAD: ${{ inputs.reviewed_upload }}
+        run: bash scripts/verify-release.sh
+      - name: Validate release
+        run: |
+          python3 scripts/validate-extension.py
+          node --test scripts/*.test.mjs
+      - name: Check version and build from the signed commit
+        id: package
+        run: |
+          python3 scripts/package-extension.py "$GITHUB_REF_NAME" "$RUNNER_TEMP/extension.zip"
+          echo "digest=$(sha256sum "$RUNNER_TEMP/extension.zip" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - name: Save package for approved uploads
+        id: save
+        if: env.MODE == 'upload'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: extension-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/extension.zip
+          if-no-files-found: error
+          retention-days: 7
+
+  chrome:
+    needs: prepare
+    if: inputs.store != 'edge' && github.triggering_actor == 'holdenger' && (inputs.operation != 'submit' || github.run_attempt == '1')
+    name: ${{ inputs.operation || 'upload' }} / chrome / ${{ github.ref_name }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: chrome-production
+    concurrency: store-chrome
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      TARGET: chrome
+    steps: &deploy
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - if: env.MODE == 'upload'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/package
+      - name: Check package digest
+        if: env.MODE == 'upload'
+        env:
+          DIGEST: ${{ needs.prepare.outputs.digest }}
+        run: echo "$DIGEST  $RUNNER_TEMP/package/extension.zip" | sha256sum --check
+      - name: Install verified 1Password CLI
+        run: bash scripts/install-op.sh
+      - name: Run approved store operation
+        shell: bash
+        env:
+          OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
+          OP_ENVIRONMENT_ID: ${{ vars.OP_ENVIRONMENT_ID }}
+        run: |
+          set -euo pipefail
+          : "${OP_SERVICE_ACCOUNT_TOKEN:?Missing 1Password service token}"
+          : "${OP_ENVIRONMENT_ID:?Missing 1Password Environment ID}"
+          "$RUNNER_TEMP/op" run --environment "$OP_ENVIRONMENT_ID" -- \
+            env -u OP_SERVICE_ACCOUNT_TOKEN node scripts/stores.mjs "$TARGET" "$MODE" \
+            "$GITHUB_REF_NAME" "$RUNNER_TEMP/package/extension.zip" 2>/dev/null || {
+              echo "::error::Check the store dashboard before retrying. No automatic retry was made."
+              exit 1
+            }
+          echo "Completed $MODE for $TARGET ($GITHUB_REF_NAME), run ID $GITHUB_RUN_ID." >> "$GITHUB_STEP_SUMMARY"
+
+  edge:
+    needs: prepare
+    if: inputs.store != 'chrome' && github.triggering_actor == 'holdenger' && (inputs.operation != 'submit' || github.run_attempt == '1')
+    name: ${{ inputs.operation || 'upload' }} / edge / ${{ github.ref_name }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: edge-production
+    concurrency: store-edge
+    env:
+      TARGET: edge
+    steps: *deploy
