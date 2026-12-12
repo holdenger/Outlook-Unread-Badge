@@ -33,8 +33,10 @@ case "$MODE" in
       .path == ".github/workflows/stores.yml" and .actor.login == "holdenger" and
       .head_sha == $sha and .head_branch == $tag and .status == "completed"
     ' >/dev/null || fail 'Reviewed run does not match this workflow, tag and commit.'
+    # Older workflows named the job after the operation. New ones name the step.
     gh api "$api/jobs" | jq -e --arg name "upload / $STORE / $tag" '
-      any(.jobs[]; .name == $name and .conclusion == "success")
+      any(.jobs[]; .conclusion == "success" and
+        (.name == $name or any(.steps[]?; .name == $name and .conclusion == "success")))
     ' >/dev/null || fail 'No successful draft upload for this store in the reviewed run.'
     ;;
   *) fail 'Unknown store operation.' ;;

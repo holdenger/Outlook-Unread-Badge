@@ -75,7 +75,7 @@ jobs:
   chrome:
     needs: prepare
     if: inputs.store != 'edge' && github.triggering_actor == 'holdenger' && (inputs.operation != 'submit' || github.run_attempt == '1')
-    name: ${{ inputs.operation || 'upload' }} / chrome / ${{ github.ref_name }}
+    name: Chrome Web Store
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     environment: chrome-production
@@ -103,7 +103,8 @@ jobs:
         run: echo "$DIGEST  $RUNNER_TEMP/package/extension.zip" | sha256sum --check
       - name: Install verified 1Password CLI
         run: bash scripts/install-op.sh
-      - name: Run approved store operation
+      # Keep job names static for skipped jobs. verify-release.sh checks this step.
+      - name: ${{ env.MODE }} / ${{ env.TARGET }} / ${{ github.ref_name }}
         shell: bash
         env:
           OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
@@ -123,7 +124,7 @@ jobs:
   edge:
     needs: prepare
     if: inputs.store != 'chrome' && github.triggering_actor == 'holdenger' && (inputs.operation != 'submit' || github.run_attempt == '1')
-    name: ${{ inputs.operation || 'upload' }} / edge / ${{ github.ref_name }}
+    name: Microsoft Edge Add-ons
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     environment: edge-production
