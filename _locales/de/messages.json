@@ -36,7 +36,7 @@
     "message": "App-Symbol-Badge"
   },
   "optionsAppBadgeDescription": {
-    "message": "Ungelesene Anzahl auf dem Outlook-App-Symbol anzeigen. Standardmäßig ist dies unter Windows deaktiviert."
+    "message": "Zeigt die Anzahl ungelesener Nachrichten auf dem Symbol der Outlook-Web-App an. Diese Option ist standardmäßig aktiviert."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Ungelesene Anzahl auf App-Symbol anzeigen"

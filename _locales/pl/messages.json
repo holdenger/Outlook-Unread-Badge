@@ -11,7 +11,7 @@
   "optionsTitleCounterDescription": { "message": "Pokaż liczbę nieprzeczytanych w tytule strony Outlook (na przykład: (2) Poczta - ...)." },
   "optionsShowUnreadInPageTitle": { "message": "Pokaż liczbę nieprzeczytanych w tytule strony" },
   "optionsAppBadgeHeading": { "message": "Plakietka ikony aplikacji" },
-  "optionsAppBadgeDescription": { "message": "Pokaż liczbę nieprzeczytanych na ikonie aplikacji Outlook. Domyślnie ta opcja jest wyłączona w systemie Windows." },
+  "optionsAppBadgeDescription": { "message": "Pokazuje liczbę nieprzeczytanych wiadomości na ikonie aplikacji internetowej Outlook. Ta opcja jest domyślnie włączona." },
   "optionsShowUnreadOnAppIcon": { "message": "Pokaż liczbę nieprzeczytanych na ikonie aplikacji" },
   "optionsBuiltInExclusionsHeading": { "message": "Wbudowane wykluczenia" },
   "optionsBuiltInExclusionsDescription": { "message": "Wyłącz dowolną domyślną regułę wykluczania poniżej. Gdy reguła jest włączona, dany typ folderu jest wykluczany z naliczania plakietki. Te wbudowane reguły są niezależne od języka." },

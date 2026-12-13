@@ -36,7 +36,7 @@
     "message": "App Icon Badge"
   },
   "optionsAppBadgeDescription": {
-    "message": "Show unread count on Outlook app icon badge. By default, this is disabled on Windows."
+    "message": "Show the unread count on the Outlook web app icon. This is on by default."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Show unread count on app icon"

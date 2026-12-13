@@ -104,7 +104,7 @@ jobs:
           mv extension.zip "$asset"
           [[ "$(gh api "repos/$GH_REPO/git/ref/tags/$TAG" --jq .object.sha)" == "$OBJECT" ]]
           gh api "repos/$GH_REPO/git/tags/$OBJECT" --jq .message | sed '/^-----BEGIN SSH SIGNATURE-----/,$d' > notes.md
-          printf '\n## Installation\n\nDownload **%s** and extract it. In Edge or Chrome, enable Developer mode on the extensions page and select **Load unpacked**. Choose the folder containing `manifest.json`.\n\nFor an existing unpacked installation, replace the files in the same folder, click **Reload** and refresh Outlook. On Windows, enable the app icon badge in quick settings.\n\n**SHA-256** `%s`\n' "$asset" "$DIGEST" >> notes.md
+          printf '\n## Installation\n\nDownload **%s** and extract it. In Edge or Chrome, enable Developer mode on the extensions page and select **Load unpacked**. Choose the folder containing `manifest.json`.\n\nFor an existing unpacked installation, replace the files in the same folder, click **Reload** and refresh Outlook. Updates preserve saved preferences. Check Quick Settings if the badge was previously off.\n\n**SHA-256** `%s`\n' "$asset" "$DIGEST" >> notes.md
           gh release create "$TAG" "$asset" --verify-tag --title "Unread Badge for Outlook $TAG" --notes-file notes.md
           gh api "repos/$GH_REPO/releases/tags/$TAG" | jq -e --arg file "$asset" --arg digest "sha256:$DIGEST" \
             'select(.draft == false and any(.assets[]; .name == $file and .digest == $digest)) | .html_url'

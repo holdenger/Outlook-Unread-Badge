@@ -36,7 +36,7 @@
     "message": "Oznaka ikone aplikacije"
   },
   "optionsAppBadgeDescription": {
-    "message": "Prikaži število neprebranih na ikoni aplikacije Outlook. Privzeto je to v sistemu Windows izklopljeno."
+    "message": "Prikaže število neprebranih sporočil na ikoni spletne aplikacije Outlook. Možnost je privzeto vklopljena."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Prikaži število neprebranih na ikoni aplikacije"

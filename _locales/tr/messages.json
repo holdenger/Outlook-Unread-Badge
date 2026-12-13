@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "Okunmamış ileti sayısını yüklü Outlook web uygulamasının simgesinde ve tarayıcı sekmesinin başlığında gösterir."
+  },
+  "independenceNotice": {
+    "message": "Bu bağımsız uzantının Microsoft ile bir bağlantısı yoktur ve Microsoft tarafından onaylanmamıştır."
+  },
+  "popupQuickSettings": {
+    "message": "Hızlı ayarlar"
+  },
+  "popupOpenSettings": {
+    "message": "Kuralları ve ayarları yönet"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – Ayarlar"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "Önemli"
+  },
+  "optionsDisclaimerText": {
+    "message": "Yalnızca Sık Kullanılanlar bölümündeki klasörler sayılır. Özel dahil etme ve hariç tutma kuralları da yalnızca bu klasörlere uygulanır."
+  },
+  "optionsTitleCounterHeading": {
+    "message": "Başlık sayacı"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Okunmamış ileti sayısını Outlook sayfasının başlığında gösterir. Örneğin (2) Posta – …"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "Okunmamış ileti sayısını sayfa başlığında göster"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "Uygulama simgesi rozeti"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Okunmamış ileti sayısını Outlook web uygulamasının simgesinde gösterir. Varsayılan olarak açıktır."
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "Okunmamış ileti sayısını uygulama simgesinde göster"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "Varsayılan hariç tutma kuralları"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "Bir kural açıkken ilgili türdeki klasörler sayıma dahil edilmez. Her kuralı ayrı ayrı kapatabilirsiniz. Kurallar görüntüleme dilinden bağımsızdır."
+  },
+  "optionsCustomRulesHeading": {
+    "message": "Özel klasör kuralları"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "Sık Kullanılanlar bölümündeki klasörün tam adını girip sayıma dahil edilip edilmeyeceğini seçin. Özel dahil etme kuralı, yalnızca adı tam eşleşen klasör için varsayılan hariç tutma kuralını geçersiz kılar. Eşleştirmede büyük ve küçük harf ayrımı yapılmaz, aksan işaretleri dikkate alınır."
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "Tanılama"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "Geçerli ayarlar ve depolama durumu."
+  },
+  "optionsDiagExtensionId": {
+    "message": "Uzantı kimliği"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "Ayar şeması sürümü"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "Depolama türü"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "Eşitlenen depolama alanına son yazma"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "Ayarların karma değeri"
+  },
+  "optionsDiagNever": {
+    "message": "Hiçbir zaman"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "Eşitlenen depolama alanına yazılamadı. Yerel depolama alanı kullanılıyor."
+  },
+  "optionsResetHeading": {
+    "message": "Sıfırla"
+  },
+  "optionsResetDescription": {
+    "message": "Uzantının tüm ayarlarını varsayılan değerlerine döndürün."
+  },
+  "optionsResetButton": {
+    "message": "Varsayılanlara sıfırla"
+  },
+  "optionsFolderNameLabel": {
+    "message": "Klasör adı"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "Ör. Yedek"
+  },
+  "optionsActionLabel": {
+    "message": "Eylem"
+  },
+  "optionsModeExclude": {
+    "message": "Hariç tut"
+  },
+  "optionsModeInclude": {
+    "message": "Dahil et"
+  },
+  "optionsAddRule": {
+    "message": "Kural ekle"
+  },
+  "optionsRemoveRule": {
+    "message": "Kaldır"
+  },
+  "optionsNoCustomRules": {
+    "message": "Henüz özel kural eklenmedi."
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "Taslaklar"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "Silinmiş Öğeler"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "Gereksiz E-posta"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "Gönderilmiş Öğeler"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "Arşiv"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "$1 için hariç tutma kuralı etkin",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "$1 için özel kural etkin",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "Uzantı sürümü"
+  },
+  "versionLabel": {
+    "message": "Sürüm $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "Yerleşik kural güncellendi"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "Kural güncellendi"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "Kural kaldırıldı"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "Kural eklendi"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "Başlık sayacı ayarı güncellendi"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "Uygulama simgesi rozeti ayarı güncellendi"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "Varsayılan ayarlar geri yüklendi"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "Ayarlar yüklenemedi"
+  },
+  "optionsHeaderDescription": {
+    "message": "Sık Kullanılanlar bölümündeki okunmamış iletileri sayıp toplamı uygulama simgesinde ve sayfa başlığında gösterir."
+  },
+  "optionsMcasHeading": {
+    "message": "Defender for Cloud Apps (MCAS) desteği"
+  },
+  "optionsMcasDescription": {
+    "message": "Kuruluşunuz Outlook’a Microsoft Defender for Cloud Apps üzerinden erişiyorsa (adres .mcas.ms ile bitiyorsa) bu seçeneği açın. Tarayıcı yalnızca outlook.cloud.microsoft.mcas.ms için erişim izni ister."
+  },
+  "optionsMcasToggle": {
+    "message": "MCAS ara sunucusu üzerinden Outlook desteğini aç"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "MCAS desteği açıldı"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "MCAS desteği kapatıldı"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "İzin verilmedi"
+  },
+  "optionsStatusMcasError": {
+    "message": "MCAS desteği güncellenemedi"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "İş veya okul hesabı mı kullanıyorsunuz? Outlook adresiniz .mcas.ms ile bitiyorsa kuruluşunuz güvenlik amaçlı bir ara sunucu kullanıyor. Aşağıdaki “Defender for Cloud Apps (MCAS) desteği” bölümünde ara sunucu desteğini açın."
+  },
+  "popupMcasBannerText": {
+    "message": "Outlook adresiniz .mcas.ms ile bittiği için kuruluşunuz bir güvenlik ara sunucusu kullanıyor olabilir. Rozetin çalışması için ara sunucu desteğini açın."
+  },
+  "popupMcasEnableButton": {
+    "message": "Ara sunucu desteğini aç"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "Ara sunucu desteği açıldı. Outlook sekmesini yeniden yükleyin."
+  }
+}

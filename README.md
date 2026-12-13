@@ -4,19 +4,19 @@ See your unread message count on the Outlook web app icon in the macOS Dock or W
 
 **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/unread-badge-for-outlook/fhihdgijeabahjcejipbolidghcckjop)** · **[Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/unread-badge-for-outlook/cdmjiaadlfcfhkldbjjoikeihgbmeffg)**
 
-To see the badge, install Outlook on the web as an app (PWA) and keep it open. On Windows, turn on the app icon badge in the extension’s quick settings.
+To see the badge, install Outlook on the web as an app (PWA) and keep it open. The badge is on by default for new installations starting with 0.2.4. Updates preserve your saved preferences. If you previously used the extension on Windows, check the app icon toggle in Quick Settings.
 
 The extension supports `outlook.office.com`, `outlook.live.com` and `outlook.cloud.microsoft`. If your organization uses `outlook.cloud.microsoft.mcas.ms`, [enable proxy support](#work-accounts-behind-defender-for-cloud-apps-mcas).
 
 This extension is not affiliated with or endorsed by Microsoft. Microsoft and Outlook are trademarks of the Microsoft group of companies.
 
-![Outlook browser tab showing three unread messages](screenshots/tab-title.png)
+![Three unread messages on the Outlook web app icon in the macOS Dock and Windows 11 taskbar](screenshots/app-badge.png)
 
 ## How it works
 
 - `content.js` sums unread counts from folders listed under `Favorites`.
 - Optional title counter (enabled by default): prepends unread count to the page title (for example `(2) Mail – ...`).
-- Optional app icon badge counter: can be disabled in settings, and defaults to disabled on Windows when unset.
+- You can turn the app icon badge and tab counter on or off independently in Quick Settings.
 - It excludes common system folders by default using folder icon signatures (language-agnostic): `Drafts`, `Deleted`, `Junk`, `Sent`, `Archive`.
 - In settings, you can disable any built-in exclusion with toggle switches.
 - You can override folder handling with custom rules in extension settings (`Include` / `Exclude` by folder name; last matching rule wins), but these rules are applied only to folders currently present in `Favorites`.
@@ -60,18 +60,9 @@ After updating an unpacked copy, click **Reload** on the **Unread Badge for Outl
 
 ## Screenshots
 
-| macOS Dock | Windows taskbar |
-| --- | --- |
-| ![Outlook web app with a badge showing three unread messages in the Dock](screenshots/macos-dock.png) | ![Outlook web app with a badge showing six unread messages on the taskbar](screenshots/windows-taskbar.png) |
+![Outlook browser tab showing three unread messages](screenshots/tab-title.png)
 
 ![Quick settings for the tab title and app icon](screenshots/quick-settings.png)
-
-<details>
-<summary>Quick settings in Slovak (shown in version 0.2.2)</summary>
-
-<img src="screenshots/quick-settings-sk.png" alt="Rýchle nastavenia počítadla v názve stránky a na ikone aplikácie" width="320">
-
-</details>
 
 ![Built-in folder exclusions](screenshots/exclusions.png)
 
@@ -108,7 +99,7 @@ Use `store=edge` for Edge. After a timeout or unexpected response, check the das
 
 The original icon source is [artwork/unread-badge.svg](artwork/unread-badge.svg). Run `./scripts/render-icons.sh` with `rsvg-convert` from librsvg installed to regenerate the PNGs.
 
-Store listings use separate artwork. Update descriptions, logos and screenshots in both dashboards. Use [the 300 px logo](icons/unread-badge-300.png) for Edge Add-ons and [the 128 px icon](icons/unread-badge-128.png) for the Chrome Web Store. The legacy `submit-to-stores.sh` script is outside the GitHub Actions release process.
+Store listings use separate artwork. Use the [localized descriptions](store-listings/) for the new languages in both dashboards. Update logos and screenshots in both stores. Use [the 300 px logo](icons/unread-badge-300.png) for Edge Add-ons and [the 128 px icon](icons/unread-badge-128.png) for the Chrome Web Store. The legacy `submit-to-stores.sh` script is outside the GitHub Actions release process.
 
 ## GitHub Releases
 

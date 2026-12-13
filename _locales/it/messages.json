@@ -36,7 +36,7 @@
     "message": "Badge icona app"
   },
   "optionsAppBadgeDescription": {
-    "message": "Mostra il numero di non letti sul badge dell'icona dell'app Outlook. Per impostazione predefinita è disattivato su Windows."
+    "message": "Mostra il numero di messaggi non letti sull’icona dell’app Web di Outlook. Questa opzione è attiva per impostazione predefinita."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Mostra il numero di non letti sull'icona app"

@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "Afișează numărul de mesaje necitite pe pictograma aplicației web Outlook instalate și în titlul filei."
+  },
+  "independenceNotice": {
+    "message": "Această extensie independentă nu este afiliată cu Microsoft și nu este aprobată oficial de Microsoft."
+  },
+  "popupQuickSettings": {
+    "message": "Setări rapide"
+  },
+  "popupOpenSettings": {
+    "message": "Gestionează regulile și setările"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – Setări"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "Important"
+  },
+  "optionsDisclaimerText": {
+    "message": "Sunt luate în calcul doar folderele din Preferințe. Regulile personalizate de includere și excludere se aplică doar acestor foldere."
+  },
+  "optionsTitleCounterHeading": {
+    "message": "Contor în titlu"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Afișează numărul de mesaje necitite în titlul paginii Outlook, de exemplu (2) Mail – …"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "Arată numărul de mesaje necitite în titlul paginii"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "Insignă pe pictograma aplicației"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Afișează numărul de mesaje necitite pe pictograma aplicației web Outlook. Opțiunea este activată implicit."
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "Arată numărul de mesaje necitite pe pictograma aplicației"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "Excluderi implicite"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "Când o regulă este activată, folderele de acel tip sunt excluse din calcul. Poți dezactiva fiecare regulă separat. Regulile funcționează indiferent de limba interfeței."
+  },
+  "optionsCustomRulesHeading": {
+    "message": "Reguli personalizate pentru foldere"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "Introdu numele exact al unui folder din Preferințe și alege dacă îl incluzi sau îl excluzi. O regulă de includere are prioritate față de excluderea implicită doar pentru numele exact. Se ține cont de diacritice, dar nu de diferența dintre majuscule și minuscule."
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "Diagnosticare"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "Setările curente și starea stocării."
+  },
+  "optionsDiagExtensionId": {
+    "message": "ID-ul extensiei"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "Versiunea schemei de setări"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "Tipul de stocare"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "Ultima scriere în spațiul sincronizat"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "Valoarea hash a setărilor"
+  },
+  "optionsDiagNever": {
+    "message": "Niciodată"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "Scrierea în spațiul sincronizat a eșuat. Se folosește stocarea locală."
+  },
+  "optionsResetHeading": {
+    "message": "Resetare"
+  },
+  "optionsResetDescription": {
+    "message": "Restabilește toate setările implicite ale extensiei."
+  },
+  "optionsResetButton": {
+    "message": "Restabilește setările implicite"
+  },
+  "optionsFolderNameLabel": {
+    "message": "Nume folder"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "De exemplu, Copie de rezervă"
+  },
+  "optionsActionLabel": {
+    "message": "Acțiune"
+  },
+  "optionsModeExclude": {
+    "message": "Exclude"
+  },
+  "optionsModeInclude": {
+    "message": "Include"
+  },
+  "optionsAddRule": {
+    "message": "Adaugă regula"
+  },
+  "optionsRemoveRule": {
+    "message": "Elimină"
+  },
+  "optionsNoCustomRules": {
+    "message": "Nu ai adăugat încă reguli personalizate."
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "Schițe"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "Elemente șterse"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "E-mail nedorit"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "Elemente trimise"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "Arhivă"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "Excluderea pentru $1 este activată",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "Regula personalizată pentru $1 este activată",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "Versiunea extensiei"
+  },
+  "versionLabel": {
+    "message": "Versiunea $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "Regula predefinită a fost actualizată"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "Regula a fost actualizată"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "Regula a fost eliminată"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "Regula a fost adăugată"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "Setarea contorului din titlu a fost actualizată"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "Setarea insignei aplicației a fost actualizată"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "Setările implicite au fost restabilite"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "Setările nu au putut fi încărcate"
+  },
+  "optionsHeaderDescription": {
+    "message": "Numără mesajele necitite din Preferințe și afișează totalul pe pictograma aplicației și în titlul paginii."
+  },
+  "optionsMcasHeading": {
+    "message": "Suport pentru Defender for Cloud Apps (MCAS)"
+  },
+  "optionsMcasDescription": {
+    "message": "Dacă organizația ta folosește Outlook prin Microsoft Defender for Cloud Apps (adresa se termină în .mcas.ms), activează această opțiune. Browserul va solicita permisiunea de acces doar pentru outlook.cloud.microsoft.mcas.ms."
+  },
+  "optionsMcasToggle": {
+    "message": "Activează suportul pentru Outlook prin proxy-ul MCAS"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "Suportul pentru MCAS a fost activat"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "Suportul pentru MCAS a fost dezactivat"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "Permisiunea nu a fost acordată"
+  },
+  "optionsStatusMcasError": {
+    "message": "Suportul pentru MCAS nu a putut fi actualizat"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "Folosești un cont de la locul de muncă sau de la școală? Dacă adresa Outlook se termină în .mcas.ms, organizația ta folosește un proxy de securitate. Activează suportul pentru proxy în secțiunea „Suport pentru Defender for Cloud Apps (MCAS)” de mai jos."
+  },
+  "popupMcasBannerText": {
+    "message": "Se pare că organizația ta folosește Outlook printr-un proxy de securitate (adresa se termină în .mcas.ms). Activează suportul pentru proxy ca să vezi insigna."
+  },
+  "popupMcasEnableButton": {
+    "message": "Activează suportul pentru proxy"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "Suportul pentru proxy a fost activat. Reîncarcă fila Outlook."
+  }
+}

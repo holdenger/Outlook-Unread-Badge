@@ -1,0 +1,7 @@
+Vezi numărul de mesaje necitite pe pictograma Outlook din Dock pe macOS sau din bara de activități pe Windows. Instalează Outlook pe web ca aplicație (PWA) și las-o deschisă. Insigna este activată implicit. Poți afișa numărul și în titlul filei din browser.
+
+Unread Badge for Outlook numără mesajele necitite doar din folderele din Preferințe. În mod implicit, exclude Schițe, Elemente șterse, E-mail nedorit, Elemente trimise și Arhivă. Poți modifica excluderile sau poți include ori exclude foldere din Preferințe după numele exact.
+
+Dacă organizația ta folosește outlook.cloud.microsoft.mcas.ms, activează suportul pentru Microsoft Defender for Cloud Apps (MCAS) în setări și permite accesul la acest domeniu.
+
+Extensia numără mesajele local în browser și nu trimite dezvoltatorului conținutul acestora. Această extensie independentă nu este afiliată cu Microsoft și nu este aprobată oficial de Microsoft.

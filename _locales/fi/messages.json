@@ -36,7 +36,7 @@
     "message": "Sovelluskuvakkeen badge"
   },
   "optionsAppBadgeDescription": {
-    "message": "Näytä lukemattomien määrä Outlook-sovelluskuvakkeessa. Oletuksena tämä on pois käytöstä Windowsissa."
+    "message": "Näyttää lukemattomien viestien määrän Outlook-verkkosovelluksen kuvakkeessa. Asetus on oletusarvoisesti käytössä."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Näytä lukemattomien määrä sovelluskuvakkeessa"

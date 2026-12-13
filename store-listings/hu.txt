@@ -1,0 +1,7 @@
+Az olvasatlan levelek számát közvetlenül az Outlook ikonján láthatja a macOS Dockjában vagy a Windows tálcáján. Telepítse a Webes Outlookot alkalmazásként (PWA), és tartsa megnyitva. A jelvény alapértelmezés szerint aktív. A számot a böngészőlap címében is megjelenítheti.
+
+Az Unread Badge for Outlook csak a Kedvencek mappáiban lévő olvasatlan leveleket számolja. A Piszkozatok, a Törölt elemek, a Levélszemét, az Elküldött elemek és az Archívum alapértelmezés szerint kimaradnak. Módosíthatja a kizárásokat, vagy a pontos név alapján felvehet és kizárhat kedvenc mappákat.
+
+Ha szervezete az outlook.cloud.microsoft.mcas.ms címet használja, engedélyezze a Microsoft Defender for Cloud Apps (MCAS) támogatását és a tartomány elérését.
+
+A számlálás helyben, a böngészőben történik. A bővítmény nem küldi el a levelek tartalmát a fejlesztőnek. Ez a független bővítmény nem áll kapcsolatban a Microsofttal, és nem élvezi a vállalat hivatalos támogatását.

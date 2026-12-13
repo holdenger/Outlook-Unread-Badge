@@ -121,11 +121,6 @@
     return normalized;
   }
 
-  function normalizeShowTitleCount(rawValue) {
-    if (typeof rawValue === "boolean") return rawValue;
-    return true;
-  }
-
   function isWindowsPlatform() {
     const uaPlatform = navigator.userAgentData && navigator.userAgentData.platform;
     if (typeof uaPlatform === "string" && uaPlatform.toLowerCase().includes("windows")) return true;
@@ -133,11 +128,6 @@
     if (/win/i.test(platform)) return true;
     const ua = navigator.userAgent || "";
     return /windows/i.test(ua);
-  }
-
-  function normalizeShowAppBadge(rawValue) {
-    if (typeof rawValue === "boolean") return rawValue;
-    return !isWindowsPlatform();
   }
 
   function publishBadgeOptions() {
@@ -202,8 +192,8 @@
   function applySettings(settings) {
     customFolderRules = normalizeRules(settings.folderRules);
     builtInRuleState = normalizeBuiltInRuleState(settings.builtInRuleState);
-    showUnreadInTitle = normalizeShowTitleCount(settings.display.showUnreadInTitle);
-    showUnreadOnAppIcon = normalizeShowAppBadge(settings.display.showUnreadOnAppIcon);
+    showUnreadInTitle = settings.display.showUnreadInTitle !== false;
+    showUnreadOnAppIcon = settings.display.showUnreadOnAppIcon !== false;
     isWindows = isWindowsPlatform();
   }
 

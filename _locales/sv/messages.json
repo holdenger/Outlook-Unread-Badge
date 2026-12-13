@@ -36,7 +36,7 @@
     "message": "Appikon-badge"
   },
   "optionsAppBadgeDescription": {
-    "message": "Visa antal olästa på Outlook-appens ikonbadge. Som standard är detta avstängt i Windows."
+    "message": "Visar antalet olästa meddelanden på ikonen för Outlooks webbapp. Funktionen är aktiverad som standard."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Visa antal olästa på appikon"

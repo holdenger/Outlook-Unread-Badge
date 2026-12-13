@@ -1,0 +1,7 @@
+Okunmamış ileti sayısını macOS Dock’undaki veya Windows görev çubuğundaki Outlook simgesinde görün. Web üzerinde Outlook’u uygulama (PWA) olarak yükleyip açık tutun. Rozet varsayılan olarak açıktır. Sayıyı tarayıcı sekmesinin başlığında da gösterebilirsiniz.
+
+Unread Badge for Outlook yalnızca Sık Kullanılanlar bölümündeki klasörlerin okunmamış iletilerini sayar. Taslaklar, Silinmiş Öğeler, Gereksiz E-posta, Gönderilmiş Öğeler ve Arşiv varsayılan olarak hariç tutulur. Bu kuralları değiştirebilir veya klasörleri tam adlarıyla sayıma dahil edebilir ya da hariç tutabilirsiniz.
+
+Kuruluşunuz outlook.cloud.microsoft.mcas.ms kullanıyorsa ayarlarda Microsoft Defender for Cloud Apps (MCAS) desteğini açın ve bu etki alanına erişime izin verin.
+
+Sayım tarayıcıda yerel olarak yapılır. Uzantı, e-postaların içeriğini geliştiriciye göndermez. Bu bağımsız uzantının Microsoft ile bir bağlantısı yoktur ve Microsoft tarafından onaylanmamıştır.

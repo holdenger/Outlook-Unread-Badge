@@ -1,0 +1,7 @@
+Se antallet af ulæste mails på Outlook-ikonet i Dock på macOS eller på proceslinjen i Windows. Installer Outlook på internettet som en app (PWA), og lad den være åben. Badget er som standard slået til. Du kan også vise antallet i browserfanens titel.
+
+Unread Badge for Outlook tæller kun ulæste mails i mapper under Favoritter. Som standard udelades Kladder, Slettet post, Uønsket mail, Sendt post og Arkiv. Du kan ændre disse regler eller medtage og udelade mapper under Favoritter ved at angive det nøjagtige mappenavn.
+
+Hvis din organisation bruger outlook.cloud.microsoft.mcas.ms, skal du slå understøttelse af Microsoft Defender for Cloud Apps (MCAS) til i indstillingerne og give adgang til domænet.
+
+Udvidelsen tæller lokalt i browseren og sender ikke indholdet af dine mails til udvikleren. Denne uafhængige udvidelse er ikke tilknyttet eller godkendt af Microsoft.

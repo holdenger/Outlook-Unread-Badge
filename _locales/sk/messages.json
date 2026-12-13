@@ -36,7 +36,7 @@
     "message": "Odznak na ikone aplikácie"
   },
   "optionsAppBadgeDescription": {
-    "message": "Zobraziť počet neprečítaných na ikone aplikácie Outlook. Predvolene je táto možnosť vo Windows vypnutá."
+    "message": "Zobrazuje počet neprečítaných správ na ikone webovej aplikácie Outlook. Táto možnosť je predvolene zapnutá."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Zobraziť počet neprečítaných na ikone aplikácie"

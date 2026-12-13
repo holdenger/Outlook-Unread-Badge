@@ -36,7 +36,7 @@
     "message": "Rakenduse ikooni märgis"
   },
   "optionsAppBadgeDescription": {
-    "message": "Kuva lugemata kirjade arv Outlooki rakenduse ikoonil. Vaikimisi on see Windowsis välja lülitatud."
+    "message": "Kuvab lugemata kirjade arvu Outlooki veebirakenduse ikoonil. See valik on vaikimisi sisse lülitatud."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Kuva lugemata arv rakenduse ikoonil"

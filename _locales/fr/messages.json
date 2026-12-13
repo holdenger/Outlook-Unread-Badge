@@ -36,7 +36,7 @@
     "message": "Badge de l'icône d'application"
   },
   "optionsAppBadgeDescription": {
-    "message": "Affiche le nombre de non lus sur l'icône de l'application Outlook. Par défaut, cette option est désactivée sous Windows."
+    "message": "Affiche le nombre de messages non lus sur l’icône de l’application web Outlook. Cette option est activée par défaut."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Afficher le nombre de non lus sur l'icône"

@@ -1,0 +1,7 @@
+在 macOS 的 Dock 或 Windows 工作列上，直接從 Outlook 圖示查看未讀郵件數。請將 Outlook 網頁版安裝為應用程式 (PWA) 並保持開啟。圖示徽章預設為開啟。你也可以在瀏覽器分頁標題中顯示未讀郵件數。
+
+Unread Badge for Outlook 只計算「我的最愛」中各資料夾的未讀郵件。預設會排除「草稿」、「刪除的郵件」、「垃圾郵件」、「寄件備份」和「封存」。你可以變更這些排除項目，或依完整名稱指定要納入或排除的資料夾。
+
+如果貴組織使用 outlook.cloud.microsoft.mcas.ms，請在擴充功能設定中啟用 Microsoft Defender for Cloud Apps (MCAS) 支援，並允許存取該網域。
+
+擴充功能會在本機瀏覽器中計算未讀郵件數，不會將郵件內容傳送給開發人員。 本擴充功能由獨立開發人員提供，與 Microsoft 無隸屬關係，也未獲 Microsoft 背書。

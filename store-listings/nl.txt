@@ -1,0 +1,7 @@
+Bekijk het aantal ongelezen berichten op het Outlook-pictogram in het Dock van macOS of op de Windows-taakbalk. Installeer de webversie van Outlook als app (PWA) en laat deze open. De badge staat standaard aan. Je kunt het aantal ook in de titel van het browsertabblad tonen.
+
+Unread Badge for Outlook telt alleen ongelezen berichten in mappen onder Favorieten. Concepten, Verwijderde items, Ongewenste e-mail, Verzonden items en Archief tellen standaard niet mee. Je kunt deze uitsluitingen aanpassen of favoriete mappen op basis van hun exacte naam meetellen of uitsluiten.
+
+Gebruikt je organisatie outlook.cloud.microsoft.mcas.ms? Schakel dan in de instellingen ondersteuning voor Microsoft Defender for Cloud Apps (MCAS) in en geef toegang tot dat domein.
+
+De extensie telt lokaal in je browser en stuurt geen e-mailinhoud naar de ontwikkelaar. Deze onafhankelijke extensie is niet verbonden aan Microsoft en wordt niet door Microsoft onderschreven.

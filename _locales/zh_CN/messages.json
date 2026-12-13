@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "在已安装的 Outlook 网页应用图标和浏览器标签页标题中显示未读邮件数。"
+  },
+  "independenceNotice": {
+    "message": "本扩展由独立开发者提供，与 Microsoft 无隶属关系，也未获得 Microsoft 的认可。"
+  },
+  "popupQuickSettings": {
+    "message": "快速设置"
+  },
+  "popupOpenSettings": {
+    "message": "管理规则和设置"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – 设置"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "注意事项"
+  },
+  "optionsDisclaimerText": {
+    "message": "仅统计“收藏夹”中的文件夹。自定义包含和排除规则也仅适用于这些文件夹。"
+  },
+  "optionsTitleCounterHeading": {
+    "message": "标题计数"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "在 Outlook 页面标题中显示未读邮件数，例如“(2) 邮件 – …”。"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "在页面标题中显示未读邮件数"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "应用图标徽章"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "在 Outlook 网页应用图标上显示未读邮件数。此选项默认开启。"
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "在应用图标上显示未读邮件数"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "默认排除项"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "开启规则后，统计时会排除该类型的文件夹。可单独关闭任一规则。这些规则不受界面语言影响。"
+  },
+  "optionsCustomRulesHeading": {
+    "message": "自定义文件夹规则"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "输入“收藏夹”中文件夹的完整名称，然后选择包含或排除。自定义包含规则仅对名称完全匹配的文件夹优先于默认排除规则。匹配时忽略大小写，但区分变音符号。"
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "诊断"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "当前设置和存储状态。"
+  },
+  "optionsDiagExtensionId": {
+    "message": "扩展 ID"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "设置架构版本"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "存储后端"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "上次写入同步存储的时间"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "设置哈希值"
+  },
+  "optionsDiagNever": {
+    "message": "从未"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "写入同步存储失败，已改用本地存储。"
+  },
+  "optionsResetHeading": {
+    "message": "重置"
+  },
+  "optionsResetDescription": {
+    "message": "将扩展的所有设置恢复为默认值。"
+  },
+  "optionsResetButton": {
+    "message": "恢复默认设置"
+  },
+  "optionsFolderNameLabel": {
+    "message": "文件夹名称"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "例如，备份"
+  },
+  "optionsActionLabel": {
+    "message": "操作"
+  },
+  "optionsModeExclude": {
+    "message": "排除"
+  },
+  "optionsModeInclude": {
+    "message": "包含"
+  },
+  "optionsAddRule": {
+    "message": "添加规则"
+  },
+  "optionsRemoveRule": {
+    "message": "移除"
+  },
+  "optionsNoCustomRules": {
+    "message": "尚未添加自定义规则。"
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "草稿"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "已删除邮件"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "垃圾邮件"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "已发送邮件"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "存档"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "已启用“$1”的排除规则",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "已启用“$1”的自定义规则",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "扩展版本"
+  },
+  "versionLabel": {
+    "message": "版本 $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "已更新内置规则"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "已更新规则"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "已移除规则"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "已添加规则"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "已更新标题计数设置"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "已更新应用图标徽章设置"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "已恢复默认设置"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "无法加载设置"
+  },
+  "optionsHeaderDescription": {
+    "message": "统计“收藏夹”中的未读邮件数，并在应用图标和页面标题中显示总数。"
+  },
+  "optionsMcasHeading": {
+    "message": "Defender for Cloud Apps (MCAS) 支持"
+  },
+  "optionsMcasDescription": {
+    "message": "如果你的组织通过 Microsoft Defender for Cloud Apps 访问 Outlook（网址以 .mcas.ms 结尾），请开启此选项以允许运行扩展。浏览器只会请求访问 outlook.cloud.microsoft.mcas.ms 的权限。"
+  },
+  "optionsMcasToggle": {
+    "message": "支持通过 MCAS 代理访问 Outlook"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "已启用 MCAS 支持"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "已禁用 MCAS 支持"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "未获得权限"
+  },
+  "optionsStatusMcasError": {
+    "message": "无法更新 MCAS 支持设置"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "使用工作或学校帐户？如果 Outlook 网址以 .mcas.ms 结尾，则你的组织使用了安全代理。请在下方的“Defender for Cloud Apps (MCAS) 支持”中启用代理支持。"
+  },
+  "popupMcasBannerText": {
+    "message": "你的组织似乎通过安全代理访问 Outlook（网址以 .mcas.ms 结尾）。请启用代理支持，以便正常显示徽章。"
+  },
+  "popupMcasEnableButton": {
+    "message": "启用代理支持"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "已启用代理支持。请重新加载 Outlook 标签页。"
+  }
+}

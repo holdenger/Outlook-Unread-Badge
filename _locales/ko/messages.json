@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "설치된 Outlook 웹앱 아이콘과 브라우저 탭 제목에 읽지 않은 메일 수를 표시합니다."
+  },
+  "independenceNotice": {
+    "message": "이 확장 프로그램은 독립적으로 개발되었으며 Microsoft와 제휴 관계가 없고 Microsoft의 공식 승인을 받지 않았습니다."
+  },
+  "popupQuickSettings": {
+    "message": "빠른 설정"
+  },
+  "popupOpenSettings": {
+    "message": "규칙 및 설정 관리"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – 설정"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "유의 사항"
+  },
+  "optionsDisclaimerText": {
+    "message": "즐겨찾기에 있는 폴더의 메일만 집계합니다. 사용자 지정 포함 및 제외 규칙도 즐겨찾기에 있는 폴더에만 적용됩니다."
+  },
+  "optionsTitleCounterHeading": {
+    "message": "제목의 메일 수"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Outlook 페이지 제목에 읽지 않은 메일 수를 표시합니다(예시 (2) 메일 – …)."
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "페이지 제목에 읽지 않은 메일 수 표시"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "앱 아이콘 배지"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Outlook 웹앱 아이콘에 읽지 않은 메일 수를 표시합니다. 기본적으로 켜져 있습니다."
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "앱 아이콘에 읽지 않은 메일 수 표시"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "기본 제외 규칙"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "규칙을 켜면 해당 유형의 폴더가 집계에서 제외됩니다. 각 규칙을 개별적으로 끌 수 있습니다. 표시 언어와 관계없이 적용됩니다."
+  },
+  "optionsCustomRulesHeading": {
+    "message": "사용자 지정 폴더 규칙"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "즐겨찾기에 있는 폴더 이름을 정확히 입력하고 집계에 포함할지 제외할지 선택하세요. 이름이 정확히 일치할 때만 사용자 지정 포함 규칙이 기본 제외 규칙보다 우선합니다. 대소문자는 구분하지 않지만 발음 구별 기호는 구분합니다."
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "진단"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "현재 설정 및 저장소 상태입니다."
+  },
+  "optionsDiagExtensionId": {
+    "message": "확장 프로그램 ID"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "설정 스키마 버전"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "저장소 유형"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "동기화 저장소에 마지막으로 저장한 시간"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "설정 해시"
+  },
+  "optionsDiagNever": {
+    "message": "기록 없음"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "동기화 저장소에 저장하지 못해 로컬 저장소를 사용합니다."
+  },
+  "optionsResetHeading": {
+    "message": "초기화"
+  },
+  "optionsResetDescription": {
+    "message": "확장 프로그램의 모든 설정을 기본값으로 되돌립니다."
+  },
+  "optionsResetButton": {
+    "message": "기본값으로 복원"
+  },
+  "optionsFolderNameLabel": {
+    "message": "폴더 이름"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "예시 백업"
+  },
+  "optionsActionLabel": {
+    "message": "작업"
+  },
+  "optionsModeExclude": {
+    "message": "제외"
+  },
+  "optionsModeInclude": {
+    "message": "포함"
+  },
+  "optionsAddRule": {
+    "message": "규칙 추가"
+  },
+  "optionsRemoveRule": {
+    "message": "삭제"
+  },
+  "optionsNoCustomRules": {
+    "message": "아직 사용자 지정 규칙이 없습니다."
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "임시 보관함"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "지운 편지함"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "정크 메일"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "보낸 편지함"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "보관"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "$1 제외 규칙 사용 중",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "$1 사용자 지정 규칙 사용 중",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "확장 프로그램 버전"
+  },
+  "versionLabel": {
+    "message": "버전 $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "기본 규칙을 업데이트했습니다"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "규칙을 업데이트했습니다"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "규칙을 삭제했습니다"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "규칙을 추가했습니다"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "제목의 메일 수 설정을 업데이트했습니다"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "앱 아이콘 배지 설정을 업데이트했습니다"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "설정을 기본값으로 복원했습니다"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "설정을 불러오지 못했습니다"
+  },
+  "optionsHeaderDescription": {
+    "message": "즐겨찾기에서 읽지 않은 메일 수를 집계하여 앱 아이콘과 페이지 제목에 표시합니다."
+  },
+  "optionsMcasHeading": {
+    "message": "Defender for Cloud Apps(MCAS) 지원"
+  },
+  "optionsMcasDescription": {
+    "message": "조직에서 Microsoft Defender for Cloud Apps를 통해 Outlook에 접속하는 경우(주소 끝이 .mcas.ms) 이 옵션을 켜세요. 브라우저는 outlook.cloud.microsoft.mcas.ms에 대한 액세스 권한만 요청합니다."
+  },
+  "optionsMcasToggle": {
+    "message": "MCAS 프록시를 통한 Outlook 액세스 지원"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "MCAS 지원을 켰습니다"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "MCAS 지원을 껐습니다"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "권한이 부여되지 않았습니다"
+  },
+  "optionsStatusMcasError": {
+    "message": "MCAS 지원 설정을 업데이트하지 못했습니다"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "회사 또는 학교 계정을 사용하시나요? Outlook 주소가 .mcas.ms로 끝나면 조직에서 보안 프록시를 사용하고 있습니다. 아래 ‘Defender for Cloud Apps(MCAS) 지원’에서 프록시 지원을 켜세요."
+  },
+  "popupMcasBannerText": {
+    "message": "Outlook 주소가 .mcas.ms로 끝나므로 조직에서 보안 프록시를 사용하는 것으로 보입니다. 배지를 표시하려면 프록시 지원을 켜세요."
+  },
+  "popupMcasEnableButton": {
+    "message": "프록시 지원 켜기"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "프록시 지원을 켰습니다. Outlook 탭을 새로고침하세요."
+  }
+}

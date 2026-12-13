@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "Toont het aantal ongelezen berichten op het pictogram van de geïnstalleerde Outlook-webapp en in de tabbladtitel."
+  },
+  "independenceNotice": {
+    "message": "Deze onafhankelijke extensie is niet verbonden aan Microsoft en wordt niet door Microsoft onderschreven."
+  },
+  "popupQuickSettings": {
+    "message": "Snelle instellingen"
+  },
+  "popupOpenSettings": {
+    "message": "Regels en instellingen beheren"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – Instellingen"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "Let op"
+  },
+  "optionsDisclaimerText": {
+    "message": "Alleen mappen in Favorieten tellen mee. Ook aangepaste regels voor het opnemen of uitsluiten van mappen gelden alleen voor mappen in Favorieten."
+  },
+  "optionsTitleCounterHeading": {
+    "message": "Teller in de titel"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Toon het aantal ongelezen berichten in de paginatitel van Outlook, bijvoorbeeld (2) E-mail – …"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "Aantal ongelezen berichten in de paginatitel tonen"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "Badge op het app-pictogram"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Toon het aantal ongelezen berichten op het pictogram van de Outlook-webapp. Deze optie staat standaard aan."
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "Aantal ongelezen berichten op het app-pictogram tonen"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "Standaarduitsluitingen"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "Als een regel aanstaat, tellen mappen van dat type niet mee. Je kunt elke regel afzonderlijk uitschakelen. De regels werken in elke taal."
+  },
+  "optionsCustomRulesHeading": {
+    "message": "Aangepaste mapregels"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "Voer de exacte naam van een map in Favorieten in en kies of je deze wilt meetellen of uitsluiten. Een regel om een map mee te tellen heeft alleen voor die exacte naam voorrang op de standaarduitsluiting. Accenten maken verschil, hoofdletters en kleine letters niet."
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "Diagnostische gegevens"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "Huidige instellingen en opslagstatus."
+  },
+  "optionsDiagExtensionId": {
+    "message": "Extensie-ID"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "Versie van het instellingenschema"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "Opslagtype"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "Laatst opgeslagen in de synchronisatieopslag"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "Hash van de instellingen"
+  },
+  "optionsDiagNever": {
+    "message": "Nooit"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "Opslaan in de synchronisatieopslag is mislukt. Lokale opslag wordt gebruikt."
+  },
+  "optionsResetHeading": {
+    "message": "Opnieuw instellen"
+  },
+  "optionsResetDescription": {
+    "message": "Herstel alle standaardinstellingen van de extensie."
+  },
+  "optionsResetButton": {
+    "message": "Standaardinstellingen herstellen"
+  },
+  "optionsFolderNameLabel": {
+    "message": "Mapnaam"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "Bijv. Back-up"
+  },
+  "optionsActionLabel": {
+    "message": "Actie"
+  },
+  "optionsModeExclude": {
+    "message": "Uitsluiten"
+  },
+  "optionsModeInclude": {
+    "message": "Meetellen"
+  },
+  "optionsAddRule": {
+    "message": "Regel toevoegen"
+  },
+  "optionsRemoveRule": {
+    "message": "Verwijderen"
+  },
+  "optionsNoCustomRules": {
+    "message": "Er zijn nog geen aangepaste regels."
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "Concepten"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "Verwijderde items"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "Ongewenste e-mail"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "Verzonden items"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "Archief"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "Uitsluiting van $1 ingeschakeld",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "Aangepaste regel voor $1 ingeschakeld",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "Extensieversie"
+  },
+  "versionLabel": {
+    "message": "Versie $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "Standaardregel bijgewerkt"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "Regel bijgewerkt"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "Regel verwijderd"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "Regel toegevoegd"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "Instelling voor de titelteller bijgewerkt"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "Instelling voor de badge bijgewerkt"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "Standaardinstellingen hersteld"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "Kan instellingen niet laden"
+  },
+  "optionsHeaderDescription": {
+    "message": "Telt ongelezen berichten in Favorieten en toont het totaal op het app-pictogram en in de paginatitel."
+  },
+  "optionsMcasHeading": {
+    "message": "Ondersteuning voor Defender for Cloud Apps (MCAS)"
+  },
+  "optionsMcasDescription": {
+    "message": "Schakel deze optie in als je organisatie Outlook via Microsoft Defender for Cloud Apps leidt (het adres eindigt op .mcas.ms). De browser vraagt alleen toegang tot outlook.cloud.microsoft.mcas.ms."
+  },
+  "optionsMcasToggle": {
+    "message": "Ondersteuning voor Outlook via de MCAS-proxy inschakelen"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "MCAS-ondersteuning ingeschakeld"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "MCAS-ondersteuning uitgeschakeld"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "Geen toestemming verleend"
+  },
+  "optionsStatusMcasError": {
+    "message": "Kan de MCAS-ondersteuning niet bijwerken"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "Gebruik je een werk- of schoolaccount? Als je Outlook-adres eindigt op .mcas.ms, gebruikt je organisatie een beveiligingsproxy. Schakel hieronder proxyondersteuning in bij ‘Ondersteuning voor Defender for Cloud Apps (MCAS)’."
+  },
+  "popupMcasBannerText": {
+    "message": "Je organisatie lijkt een beveiligingsproxy voor Outlook te gebruiken (het adres eindigt op .mcas.ms). Schakel proxyondersteuning in om de badge te zien."
+  },
+  "popupMcasEnableButton": {
+    "message": "Proxyondersteuning inschakelen"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "Proxyondersteuning ingeschakeld. Laad het Outlook-tabblad opnieuw."
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "Εμφανίζει τον αριθμό μη αναγνωσμένων μηνυμάτων στο εικονίδιο της εγκατεστημένης εφαρμογής web του Outlook και στον τίτλο καρτέλας."
+  },
+  "independenceNotice": {
+    "message": "Η επέκταση είναι ανεξάρτητη, δεν συνδέεται με τη Microsoft και δεν έχει την επίσημη έγκρισή της."
+  },
+  "popupQuickSettings": {
+    "message": "Γρήγορες ρυθμίσεις"
+  },
+  "popupOpenSettings": {
+    "message": "Διαχείριση κανόνων και ρυθμίσεων"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – Ρυθμίσεις"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "Σημαντικό"
+  },
+  "optionsDisclaimerText": {
+    "message": "Υπολογίζονται μόνο οι φάκελοι στα Αγαπημένα. Οι προσαρμοσμένοι κανόνες συμπερίληψης και εξαίρεσης ισχύουν επίσης μόνο για αυτούς τους φακέλους."
+  },
+  "optionsTitleCounterHeading": {
+    "message": "Μετρητής στον τίτλο"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Εμφάνιση του αριθμού μη αναγνωσμένων μηνυμάτων στον τίτλο της σελίδας του Outlook, π.χ. (2) Αλληλογραφία – …"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "Εμφάνιση αριθμού μη αναγνωσμένων στον τίτλο της σελίδας"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "Σήμα στο εικονίδιο της εφαρμογής"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Εμφανίζει τον αριθμό μη αναγνωσμένων μηνυμάτων στο εικονίδιο της εφαρμογής web του Outlook. Η επιλογή είναι ενεργή από προεπιλογή."
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "Εμφάνιση αριθμού μη αναγνωσμένων στο εικονίδιο της εφαρμογής"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "Προεπιλεγμένες εξαιρέσεις"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "Όταν ένας κανόνας είναι ενεργός, οι φάκελοι αυτού του τύπου εξαιρούνται από την καταμέτρηση. Μπορείτε να απενεργοποιήσετε κάθε κανόνα ξεχωριστά. Οι κανόνες ισχύουν ανεξάρτητα από τη γλώσσα."
+  },
+  "optionsCustomRulesHeading": {
+    "message": "Προσαρμοσμένοι κανόνες φακέλων"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "Πληκτρολογήστε το ακριβές όνομα ενός φακέλου στα Αγαπημένα και επιλέξτε αν θα συμπεριληφθεί ή θα εξαιρεθεί. Η συμπερίληψη υπερισχύει της προεπιλεγμένης εξαίρεσης μόνο για το συγκεκριμένο όνομα. Γίνεται διάκριση τόνων, αλλά όχι πεζών και κεφαλαίων."
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "Διαγνωστικά"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "Τρέχουσες ρυθμίσεις και κατάσταση αποθήκευσης."
+  },
+  "optionsDiagExtensionId": {
+    "message": "Αναγνωριστικό επέκτασης"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "Έκδοση σχήματος ρυθμίσεων"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "Τύπος αποθήκευσης"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "Τελευταία εγγραφή στον συγχρονισμένο χώρο"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "Τιμή κατακερματισμού ρυθμίσεων"
+  },
+  "optionsDiagNever": {
+    "message": "Ποτέ"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "Η εγγραφή στον συγχρονισμένο χώρο απέτυχε. Χρησιμοποιείται ο τοπικός χώρος αποθήκευσης."
+  },
+  "optionsResetHeading": {
+    "message": "Επαναφορά"
+  },
+  "optionsResetDescription": {
+    "message": "Επαναφορά όλων των ρυθμίσεων της επέκτασης στις προεπιλεγμένες τιμές."
+  },
+  "optionsResetButton": {
+    "message": "Επαναφορά προεπιλογών"
+  },
+  "optionsFolderNameLabel": {
+    "message": "Όνομα φακέλου"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "π.χ. Αντίγραφα ασφαλείας"
+  },
+  "optionsActionLabel": {
+    "message": "Ενέργεια"
+  },
+  "optionsModeExclude": {
+    "message": "Εξαίρεση"
+  },
+  "optionsModeInclude": {
+    "message": "Συμπερίληψη"
+  },
+  "optionsAddRule": {
+    "message": "Προσθήκη κανόνα"
+  },
+  "optionsRemoveRule": {
+    "message": "Κατάργηση"
+  },
+  "optionsNoCustomRules": {
+    "message": "Δεν υπάρχουν ακόμη προσαρμοσμένοι κανόνες."
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "Πρόχειρα"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "Διαγραμμένα"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "Ανεπιθύμητη αλληλογραφία"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "Απεσταλμένα"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "Αρχειοθήκη"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "Ενεργή εξαίρεση για $1",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "Ενεργός προσαρμοσμένος κανόνας για $1",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "Έκδοση επέκτασης"
+  },
+  "versionLabel": {
+    "message": "Έκδοση $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "Ο ενσωματωμένος κανόνας ενημερώθηκε"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "Ο κανόνας ενημερώθηκε"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "Ο κανόνας καταργήθηκε"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "Ο κανόνας προστέθηκε"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "Η ρύθμιση του μετρητή τίτλου ενημερώθηκε"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "Η ρύθμιση του σήματος ενημερώθηκε"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "Έγινε επαναφορά των προεπιλογών"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "Αποτυχία φόρτωσης ρυθμίσεων"
+  },
+  "optionsHeaderDescription": {
+    "message": "Μετρά τα μη αναγνωσμένα μηνύματα στα Αγαπημένα και εμφανίζει το σύνολο στο εικονίδιο της εφαρμογής και στον τίτλο της σελίδας."
+  },
+  "optionsMcasHeading": {
+    "message": "Υποστήριξη του Defender for Cloud Apps (MCAS)"
+  },
+  "optionsMcasDescription": {
+    "message": "Αν ο οργανισμός σας χρησιμοποιεί το Outlook μέσω του Microsoft Defender for Cloud Apps (η διεύθυνση λήγει σε .mcas.ms), ενεργοποιήστε αυτή την επιλογή. Το πρόγραμμα περιήγησης θα ζητήσει άδεια πρόσβασης μόνο για το outlook.cloud.microsoft.mcas.ms."
+  },
+  "optionsMcasToggle": {
+    "message": "Ενεργοποίηση υποστήριξης του Outlook μέσω διακομιστή μεσολάβησης MCAS"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "Η υποστήριξη MCAS ενεργοποιήθηκε"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "Η υποστήριξη MCAS απενεργοποιήθηκε"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "Δεν δόθηκε άδεια"
+  },
+  "optionsStatusMcasError": {
+    "message": "Αποτυχία ενημέρωσης της υποστήριξης MCAS"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "Χρησιμοποιείτε εταιρικό ή σχολικό λογαριασμό; Αν η διεύθυνση του Outlook λήγει σε .mcas.ms, ο οργανισμός σας χρησιμοποιεί διακομιστή μεσολάβησης ασφαλείας. Ενεργοποιήστε την υποστήριξη μεσολάβησης στην παρακάτω ενότητα «Υποστήριξη του Defender for Cloud Apps (MCAS)»."
+  },
+  "popupMcasBannerText": {
+    "message": "Ο οργανισμός σας φαίνεται να χρησιμοποιεί το Outlook μέσω διακομιστή μεσολάβησης ασφαλείας (η διεύθυνση λήγει σε .mcas.ms). Ενεργοποιήστε την υποστήριξη μεσολάβησης για να εμφανιστεί το σήμα."
+  },
+  "popupMcasEnableButton": {
+    "message": "Ενεργοποίηση υποστήριξης μεσολάβησης"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "Η υποστήριξη μεσολάβησης ενεργοποιήθηκε. Ανανεώστε την καρτέλα του Outlook."
+  }
+}

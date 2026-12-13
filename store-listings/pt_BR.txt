@@ -1,0 +1,7 @@
+Veja quantos emails não lidos você tem no ícone do Outlook no Dock do macOS ou na barra de tarefas do Windows. Instale o Outlook na Web como aplicativo (PWA) e mantenha-o aberto. O selo vem ativado por padrão. Você também pode mostrar a contagem no título da guia.
+
+O Unread Badge for Outlook soma os emails não lidos das pastas em Favoritos. Por padrão, ignora Rascunhos, Itens Excluídos, Lixo Eletrônico, Itens Enviados e Arquivo. Você pode alterar essas exclusões ou incluir e excluir pastas dos Favoritos pelo nome exato.
+
+Se sua organização usa outlook.cloud.microsoft.mcas.ms, ative o suporte ao Microsoft Defender for Cloud Apps (MCAS) nas configurações e permita o acesso a esse domínio.
+
+A contagem é feita no navegador. A extensão não envia o conteúdo dos emails ao desenvolvedor. Esta extensão é independente, sem vínculo com a Microsoft nem endosso da empresa.

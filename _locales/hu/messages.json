@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "Megjeleníti az olvasatlan levelek számát a telepített Outlook-webalkalmazás ikonján és a böngészőlap címében."
+  },
+  "independenceNotice": {
+    "message": "Ez a független bővítmény nem áll kapcsolatban a Microsofttal, és nem élvezi a vállalat hivatalos támogatását."
+  },
+  "popupQuickSettings": {
+    "message": "Gyorsbeállítások"
+  },
+  "popupOpenSettings": {
+    "message": "Szabályok és beállítások kezelése"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – Beállítások"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "Fontos"
+  },
+  "optionsDisclaimerText": {
+    "message": "Csak a Kedvencek között szereplő mappák számítanak bele az összesítésbe. Az egyéni felvételi és kizárási szabályok is csak ezekre vonatkoznak."
+  },
+  "optionsTitleCounterHeading": {
+    "message": "Számláló a címben"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Az olvasatlan levelek számának megjelenítése az Outlook oldalának címében, például (2) Posta – …"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "Olvasatlan levelek száma az oldal címében"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "Jelvény az alkalmazás ikonján"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Az olvasatlan levelek számát mutatja az Outlook-webalkalmazás ikonján. Alapértelmezés szerint be van kapcsolva."
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "Olvasatlan levelek száma az alkalmazás ikonján"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "Alapértelmezett kizárások"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "Ha egy szabály aktív, az adott típusú mappák kimaradnak az összesítésből. A szabályok egyenként kikapcsolhatók, és a felület nyelvétől függetlenül működnek."
+  },
+  "optionsCustomRulesHeading": {
+    "message": "Egyéni mappaszabályok"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "Adja meg egy kedvenc mappa pontos nevét, és válassza ki, hogy a mappa beleszámítson-e az összesítésbe. A felvételi szabály csak a pontosan egyező név esetén írja felül az alapértelmezett kizárást. A kis- és nagybetűk közötti eltérés nem számít, az ékezetek viszont igen."
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "Diagnosztika"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "Az aktuális beállítások és a tárhely állapota."
+  },
+  "optionsDiagExtensionId": {
+    "message": "Bővítményazonosító"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "A beállítási séma verziója"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "Tárhely típusa"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "Utolsó mentés a szinkronizált tárhelyre"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "Beállítások kivonata"
+  },
+  "optionsDiagNever": {
+    "message": "Soha"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "A mentés a szinkronizált tárhelyre sikertelen volt. A bővítmény a helyi tárhelyet használja."
+  },
+  "optionsResetHeading": {
+    "message": "Visszaállítás"
+  },
+  "optionsResetDescription": {
+    "message": "A bővítmény összes beállításának visszaállítása az alapértelmezett értékre."
+  },
+  "optionsResetButton": {
+    "message": "Alapértékek visszaállítása"
+  },
+  "optionsFolderNameLabel": {
+    "message": "Mappa neve"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "Pl. Biztonsági mentés"
+  },
+  "optionsActionLabel": {
+    "message": "Művelet"
+  },
+  "optionsModeExclude": {
+    "message": "Kizárás"
+  },
+  "optionsModeInclude": {
+    "message": "Felvétel"
+  },
+  "optionsAddRule": {
+    "message": "Szabály hozzáadása"
+  },
+  "optionsRemoveRule": {
+    "message": "Eltávolítás"
+  },
+  "optionsNoCustomRules": {
+    "message": "Még nincsenek egyéni szabályok."
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "Piszkozatok"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "Törölt elemek"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "Levélszemét"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "Elküldött elemek"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "Archívum"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "A(z) $1 kizárása bekapcsolva",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "A(z) $1 egyéni szabálya bekapcsolva",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "Bővítmény verziója"
+  },
+  "versionLabel": {
+    "message": "$1 verzió",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "Beépített szabály frissítve"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "Szabály frissítve"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "Szabály eltávolítva"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "Szabály hozzáadva"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "A címbeli számláló beállítása frissítve"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "Az ikonjelvény beállítása frissítve"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "Alapértékek visszaállítva"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "A beállításokat nem sikerült betölteni"
+  },
+  "optionsHeaderDescription": {
+    "message": "Összesíti a Kedvencek olvasatlan leveleit, és a számukat az alkalmazás ikonján és az oldal címében jeleníti meg."
+  },
+  "optionsMcasHeading": {
+    "message": "A Defender for Cloud Apps (MCAS) támogatása"
+  },
+  "optionsMcasDescription": {
+    "message": "Ha szervezete a Microsoft Defender for Cloud Apps szolgáltatáson keresztül éri el az Outlookot (a cím vége .mcas.ms), kapcsolja be ezt a lehetőséget. A böngésző csak az outlook.cloud.microsoft.mcas.ms tartományhoz kér hozzáférést."
+  },
+  "optionsMcasToggle": {
+    "message": "Az Outlook támogatása MCAS-proxyn keresztül"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "MCAS-támogatás bekapcsolva"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "MCAS-támogatás kikapcsolva"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "Hozzáférés megtagadva"
+  },
+  "optionsStatusMcasError": {
+    "message": "Nem sikerült frissíteni az MCAS-támogatást"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "Munkahelyi vagy iskolai fiókot használ? Ha az Outlook címe .mcas.ms végződésű, szervezete biztonsági proxyt használ. Kapcsolja be a proxytámogatást alább „A Defender for Cloud Apps (MCAS) támogatása” szakaszban."
+  },
+  "popupMcasBannerText": {
+    "message": "Úgy tűnik, szervezete biztonsági proxyn keresztül éri el az Outlookot (a cím vége .mcas.ms). A jelvény megjelenítéséhez kapcsolja be a proxytámogatást."
+  },
+  "popupMcasEnableButton": {
+    "message": "Proxytámogatás bekapcsolása"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "Proxytámogatás bekapcsolva. Töltse újra az Outlook lapját."
+  }
+}

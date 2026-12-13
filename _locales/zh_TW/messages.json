@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "在已安裝的 Outlook 網頁應用程式圖示和瀏覽器分頁標題中顯示未讀郵件數。"
+  },
+  "independenceNotice": {
+    "message": "本擴充功能由獨立開發人員提供，與 Microsoft 無隸屬關係，也未獲 Microsoft 背書。"
+  },
+  "popupQuickSettings": {
+    "message": "快速設定"
+  },
+  "popupOpenSettings": {
+    "message": "管理規則與設定"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – 設定"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "注意事項"
+  },
+  "optionsDisclaimerText": {
+    "message": "只計算「我的最愛」中的資料夾。自訂的納入與排除規則也只適用於這些資料夾。"
+  },
+  "optionsTitleCounterHeading": {
+    "message": "標題計數"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "在 Outlook 網頁標題中顯示未讀郵件數，例如「(2) 郵件 – …」。"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "在網頁標題中顯示未讀郵件數"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "應用程式圖示徽章"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "在 Outlook 網頁應用程式圖示上顯示未讀郵件數。此選項預設為開啟。"
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "在應用程式圖示上顯示未讀郵件數"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "預設排除項目"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "啟用規則後，計算時會排除該類型的資料夾。你可以個別停用各項規則。這些規則不受介面語言影響。"
+  },
+  "optionsCustomRulesHeading": {
+    "message": "自訂資料夾規則"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "輸入「我的最愛」中資料夾的完整名稱，然後選擇納入或排除。只有名稱完全相符時，自訂納入規則才會優先於預設排除規則。比對時不區分大小寫，但會區分變音符號。"
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "診斷"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "目前的設定與儲存狀態。"
+  },
+  "optionsDiagExtensionId": {
+    "message": "擴充功能 ID"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "設定結構描述版本"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "儲存後端"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "上次寫入同步儲存空間的時間"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "設定雜湊值"
+  },
+  "optionsDiagNever": {
+    "message": "從未"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "無法寫入同步儲存空間，已改用本機儲存空間。"
+  },
+  "optionsResetHeading": {
+    "message": "重設"
+  },
+  "optionsResetDescription": {
+    "message": "將擴充功能的所有設定還原為預設值。"
+  },
+  "optionsResetButton": {
+    "message": "還原預設值"
+  },
+  "optionsFolderNameLabel": {
+    "message": "資料夾名稱"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "例如，備份"
+  },
+  "optionsActionLabel": {
+    "message": "動作"
+  },
+  "optionsModeExclude": {
+    "message": "排除"
+  },
+  "optionsModeInclude": {
+    "message": "納入"
+  },
+  "optionsAddRule": {
+    "message": "新增規則"
+  },
+  "optionsRemoveRule": {
+    "message": "移除"
+  },
+  "optionsNoCustomRules": {
+    "message": "尚未新增自訂規則。"
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "草稿"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "刪除的郵件"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "垃圾郵件"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "寄件備份"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "封存"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "已啟用「$1」的排除規則",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "已啟用「$1」的自訂規則",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "擴充功能版本"
+  },
+  "versionLabel": {
+    "message": "版本 $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "已更新內建規則"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "已更新規則"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "已移除規則"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "已新增規則"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "已更新標題計數設定"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "已更新應用程式圖示徽章設定"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "已還原預設值"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "無法載入設定"
+  },
+  "optionsHeaderDescription": {
+    "message": "計算「我的最愛」中的未讀郵件數，並在應用程式圖示與網頁標題中顯示總數。"
+  },
+  "optionsMcasHeading": {
+    "message": "Defender for Cloud Apps (MCAS) 支援"
+  },
+  "optionsMcasDescription": {
+    "message": "如果貴組織透過 Microsoft Defender for Cloud Apps 存取 Outlook（網址以 .mcas.ms 結尾），請啟用此選項，讓擴充功能正常運作。瀏覽器只會要求存取 outlook.cloud.microsoft.mcas.ms 的權限。"
+  },
+  "optionsMcasToggle": {
+    "message": "支援透過 MCAS Proxy 存取 Outlook"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "已啟用 MCAS 支援"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "已停用 MCAS 支援"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "未取得權限"
+  },
+  "optionsStatusMcasError": {
+    "message": "無法更新 MCAS 支援設定"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "使用公司或學校帳戶嗎？如果 Outlook 網址以 .mcas.ms 結尾，表示貴組織使用安全性 Proxy。請在下方的「Defender for Cloud Apps (MCAS) 支援」中啟用 Proxy 支援。"
+  },
+  "popupMcasBannerText": {
+    "message": "貴組織似乎透過安全性 Proxy 存取 Outlook（網址以 .mcas.ms 結尾）。請啟用 Proxy 支援，讓徽章正常顯示。"
+  },
+  "popupMcasEnableButton": {
+    "message": "啟用 Proxy 支援"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "已啟用 Proxy 支援。請重新載入 Outlook 分頁。"
+  }
+}

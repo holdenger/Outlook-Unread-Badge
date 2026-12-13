@@ -1,0 +1,7 @@
+Consulte o número de mensagens não lidas no ícone do Outlook na Dock do macOS ou na barra de tarefas do Windows. Instale o Outlook na Web como aplicação (PWA) e mantenha-a aberta. O distintivo está ativo por predefinição. Também pode ver a contagem no título do separador.
+
+O Unread Badge for Outlook conta as mensagens não lidas apenas nas pastas dos Favoritos. Por predefinição, exclui Rascunhos, Itens Eliminados, E-mail de Lixo, Itens Enviados e Arquivo. Pode alterar estas exclusões ou incluir e excluir pastas dos Favoritos pelo nome exato.
+
+Se a sua organização utiliza outlook.cloud.microsoft.mcas.ms, ative o suporte do Microsoft Defender for Cloud Apps (MCAS) nas definições e permita o acesso a esse domínio.
+
+A contagem é feita no browser. A extensão não envia o conteúdo dos e-mails ao programador. Esta extensão é independente e não tem qualquer ligação à Microsoft nem o seu apoio oficial.

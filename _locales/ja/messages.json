@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "インストール済みの Outlook Web アプリのアイコンとブラウザーのタブのタイトルに未読メール数を表示します。"
+  },
+  "independenceNotice": {
+    "message": "この拡張機能は独自に開発されたもので、Microsoft との提携関係はなく、同社の公認も受けていません。"
+  },
+  "popupQuickSettings": {
+    "message": "クイック設定"
+  },
+  "popupOpenSettings": {
+    "message": "ルールと設定の管理"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – 設定"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "ご注意"
+  },
+  "optionsDisclaimerText": {
+    "message": "集計対象は、[お気に入り] にあるフォルダーのみです。対象に含める、または除外するカスタム ルールも、これらのフォルダーにのみ適用されます。"
+  },
+  "optionsTitleCounterHeading": {
+    "message": "タイトルの未読数"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Outlook のページ タイトルに未読数を表示します（例「(2) メール – …」）。"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "ページ タイトルに未読数を表示する"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "アプリ アイコンのバッジ"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Outlook Web アプリのアイコンに未読数を表示します。既定でオンになっています。"
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "アプリ アイコンに未読数を表示する"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "既定の除外ルール"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "ルールをオンにすると、その種類のフォルダーは集計から除外されます。ルールは個別にオフにできます。表示言語に関係なく適用されます。"
+  },
+  "optionsCustomRulesHeading": {
+    "message": "カスタム フォルダー ルール"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "[お気に入り] にあるフォルダーの名前を正確に入力し、集計に含めるか除外するかを選びます。名前が一致する場合のみ、集計に含める設定が既定の除外ルールより優先されます。大文字と小文字は区別されませんが、アクセント記号などの違いは区別されます。"
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "診断"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "現在の設定とストレージの状態。"
+  },
+  "optionsDiagExtensionId": {
+    "message": "拡張機能 ID"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "設定スキーマのバージョン"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "ストレージの種類"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "同期ストレージへの最終書き込み"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "設定のハッシュ値"
+  },
+  "optionsDiagNever": {
+    "message": "なし"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "同期ストレージへの書き込みに失敗したため、ローカル ストレージを使用しています。"
+  },
+  "optionsResetHeading": {
+    "message": "リセット"
+  },
+  "optionsResetDescription": {
+    "message": "拡張機能の設定をすべて既定値に戻します。"
+  },
+  "optionsResetButton": {
+    "message": "既定値に戻す"
+  },
+  "optionsFolderNameLabel": {
+    "message": "フォルダー名"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "例 バックアップ"
+  },
+  "optionsActionLabel": {
+    "message": "操作"
+  },
+  "optionsModeExclude": {
+    "message": "除外する"
+  },
+  "optionsModeInclude": {
+    "message": "含める"
+  },
+  "optionsAddRule": {
+    "message": "ルールの追加"
+  },
+  "optionsRemoveRule": {
+    "message": "削除"
+  },
+  "optionsNoCustomRules": {
+    "message": "カスタム ルールはまだありません。"
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "下書き"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "削除済みアイテム"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "迷惑メール"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "送信済みアイテム"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "アーカイブ"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "「$1」の除外ルールが有効",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "「$1」のカスタム ルールが有効",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "拡張機能のバージョン"
+  },
+  "versionLabel": {
+    "message": "バージョン $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "既定のルールを更新しました"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "ルールを更新しました"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "ルールを削除しました"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "ルールを追加しました"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "タイトルの未読数の設定を更新しました"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "アプリ アイコンのバッジの設定を更新しました"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "設定を既定値に戻しました"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "設定を読み込めませんでした"
+  },
+  "optionsHeaderDescription": {
+    "message": "[お気に入り] の未読メール数を集計し、アプリ アイコンとページ タイトルに表示します。"
+  },
+  "optionsMcasHeading": {
+    "message": "Defender for Cloud Apps (MCAS) のサポート"
+  },
+  "optionsMcasDescription": {
+    "message": "組織で Microsoft Defender for Cloud Apps 経由で Outlook にアクセスしている場合（アドレスの末尾が .mcas.ms）、この設定をオンにしてください。ブラウザーがアクセス許可を求めるのは outlook.cloud.microsoft.mcas.ms のみです。"
+  },
+  "optionsMcasToggle": {
+    "message": "MCAS プロキシ経由での Outlook の利用をサポートする"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "MCAS サポートを有効にしました"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "MCAS サポートを無効にしました"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "アクセスが許可されませんでした"
+  },
+  "optionsStatusMcasError": {
+    "message": "MCAS サポートの設定を更新できませんでした"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "職場または学校のアカウントをお使いですか？ Outlook のアドレスが .mcas.ms で終わる場合、組織のセキュリティ プロキシを経由しています。下の [Defender for Cloud Apps (MCAS) のサポート] でプロキシ サポートを有効にしてください。"
+  },
+  "popupMcasBannerText": {
+    "message": "Outlook のアドレスが .mcas.ms で終わっているため、組織のセキュリティ プロキシを経由しているようです。バッジを表示するにはプロキシ サポートを有効にしてください。"
+  },
+  "popupMcasEnableButton": {
+    "message": "プロキシ サポートを有効にする"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "プロキシ サポートを有効にしました。Outlook のタブを再読み込みしてください。"
+  }
+}

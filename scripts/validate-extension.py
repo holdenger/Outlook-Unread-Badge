@@ -69,6 +69,12 @@ def main():
         require(messages.keys() == default.keys(),
                 f"{path}: inconsistent message keys {messages.keys() ^ default.keys()}")
         require(messages["extName"] == default["extName"], f"{path}: inconsistent name")
+        for key, entry in messages.items():
+            value = entry["message"]
+            require(value.strip(), f"{path}: empty message for {key}")
+            require(sorted(re.findall(r"\$[1-9]", value)) ==
+                    sorted(re.findall(r"\$[1-9]", default[key]["message"])),
+                    f"{path}: inconsistent substitutions for {key}")
         require(0 < len(messages["extDescription"]["message"]) <= 132,
                 f"{path}: invalid description length")
     print(f"Validated version {manifest['version']} with {len(languages)} locales.")

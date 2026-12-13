@@ -1,0 +1,7 @@
+在 macOS 的程序坞或 Windows 任务栏上，查看 Outlook 图标上的未读邮件数。请将 Outlook 网页版安装为应用 (PWA) 并保持运行。图标徽章默认开启。你还可以在浏览器标签页标题中显示未读邮件数。
+
+Unread Badge for Outlook 仅统计“收藏夹”中各文件夹的未读邮件。默认排除“草稿”“已删除邮件”“垃圾邮件”“已发送邮件”和“存档”。你可以更改这些排除项，也可以按完整名称指定要包含或排除的文件夹。
+
+如果你的组织使用 outlook.cloud.microsoft.mcas.ms，请在扩展设置中启用 Microsoft Defender for Cloud Apps (MCAS) 支持，并允许访问该域名。
+
+扩展在浏览器中本地计算未读邮件数，不会向开发者发送邮件内容。 本扩展由独立开发者提供，与 Microsoft 无隶属关系，也未获得 Microsoft 的认可。

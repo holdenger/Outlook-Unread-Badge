@@ -36,7 +36,7 @@
     "message": "Appikon-badge"
   },
   "optionsAppBadgeDescription": {
-    "message": "Vis antall uleste på Outlook-appikonet. Som standard er dette deaktivert i Windows."
+    "message": "Viser antall uleste meldinger på ikonet for Outlook-nettappen. Dette er slått på som standard."
   },
   "optionsShowUnreadOnAppIcon": {
     "message": "Vis antall uleste på appikon"

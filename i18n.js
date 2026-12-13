@@ -22,5 +22,6 @@
   }
 
   window.__i18n = { msg, apply };
+  document.documentElement.lang = chrome.i18n.getMessage("@@ui_locale").replace(/_/g, "-") || "en";
   apply();
 })();

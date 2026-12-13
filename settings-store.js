@@ -26,15 +26,6 @@
     return JSON.parse(JSON.stringify(value));
   }
 
-  function isWindowsPlatform() {
-    const uaPlatform = navigator.userAgentData && navigator.userAgentData.platform;
-    if (typeof uaPlatform === "string" && uaPlatform.toLowerCase().includes("windows")) return true;
-    const platform = navigator.platform || "";
-    if (/win/i.test(platform)) return true;
-    const ua = navigator.userAgent || "";
-    return /windows/i.test(ua);
-  }
-
   function normalizeRuleName(name) {
     if (!name) return "";
     return String(name).replace(/\s+/g, " ").toLowerCase().trim();
@@ -58,7 +49,7 @@
       },
       display: {
         showUnreadInTitle: true,
-        showUnreadOnAppIcon: !isWindowsPlatform()
+        showUnreadOnAppIcon: true
       },
       builtInRuleState: defaultBuiltInRuleState(),
       folderRules: [],

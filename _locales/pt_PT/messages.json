@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "Mostra o número de e-mails não lidos no ícone da aplicação Web do Outlook instalada e no título do separador."
+  },
+  "independenceNotice": {
+    "message": "Esta extensão é independente e não tem qualquer ligação à Microsoft nem o seu apoio oficial."
+  },
+  "popupQuickSettings": {
+    "message": "Definições rápidas"
+  },
+  "popupOpenSettings": {
+    "message": "Gerir regras e definições"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – Definições"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "Nota importante"
+  },
+  "optionsDisclaimerText": {
+    "message": "A contagem inclui apenas as pastas nos Favoritos. As regras personalizadas de inclusão e exclusão também só se aplicam a essas pastas."
+  },
+  "optionsTitleCounterHeading": {
+    "message": "Contador no título"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Mostra o número de mensagens não lidas no título da página do Outlook, por exemplo, (2) Correio – …"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "Mostrar o número de mensagens não lidas no título da página"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "Distintivo no ícone da aplicação"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Mostra o número de mensagens não lidas no ícone da aplicação Web do Outlook. Esta opção está ativa por predefinição."
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "Mostrar o número de mensagens não lidas no ícone da aplicação"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "Exclusões predefinidas"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "Quando uma regra está ativa, as pastas desse tipo ficam fora da contagem. Pode desativar cada regra individualmente. As regras funcionam em qualquer idioma."
+  },
+  "optionsCustomRulesHeading": {
+    "message": "Regras personalizadas de pastas"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "Introduza o nome exato de uma pasta dos Favoritos e escolha se a pretende incluir ou excluir. Uma regra de inclusão prevalece sobre a exclusão predefinida apenas para esse nome. A comparação distingue acentos e ignora diferenças entre maiúsculas e minúsculas."
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "Diagnóstico"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "Definições atuais e estado do armazenamento."
+  },
+  "optionsDiagExtensionId": {
+    "message": "ID da extensão"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "Versão do esquema das definições"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "Tipo de armazenamento"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "Última gravação sincronizada"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "Hash das definições"
+  },
+  "optionsDiagNever": {
+    "message": "Nunca"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "Falha ao guardar os dados sincronizados. Está a ser utilizado o armazenamento local."
+  },
+  "optionsResetHeading": {
+    "message": "Repor"
+  },
+  "optionsResetDescription": {
+    "message": "Reponha todas as predefinições da extensão."
+  },
+  "optionsResetButton": {
+    "message": "Repor predefinições"
+  },
+  "optionsFolderNameLabel": {
+    "message": "Nome da pasta"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "Por exemplo, Cópia de segurança"
+  },
+  "optionsActionLabel": {
+    "message": "Ação"
+  },
+  "optionsModeExclude": {
+    "message": "Excluir"
+  },
+  "optionsModeInclude": {
+    "message": "Incluir"
+  },
+  "optionsAddRule": {
+    "message": "Adicionar regra"
+  },
+  "optionsRemoveRule": {
+    "message": "Remover"
+  },
+  "optionsNoCustomRules": {
+    "message": "Ainda não há regras personalizadas."
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "Rascunhos"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "Itens Eliminados"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "E-mail de Lixo"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "Itens Enviados"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "Arquivo"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "Exclusão de $1 ativa",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "Regra personalizada de $1 ativa",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "Versão da extensão"
+  },
+  "versionLabel": {
+    "message": "Versão $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "Regra predefinida atualizada"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "Regra atualizada"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "Regra removida"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "Regra adicionada"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "Definição do contador no título atualizada"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "Definição do distintivo atualizada"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "Predefinições repostas"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "Não foi possível carregar as definições"
+  },
+  "optionsHeaderDescription": {
+    "message": "Conta as mensagens não lidas nos Favoritos e mostra o total no ícone da aplicação e no título da página."
+  },
+  "optionsMcasHeading": {
+    "message": "Suporte do Defender for Cloud Apps (MCAS)"
+  },
+  "optionsMcasDescription": {
+    "message": "Se a sua organização utiliza o Microsoft Defender for Cloud Apps para aceder ao Outlook (endereço terminado em .mcas.ms), ative esta opção. O browser só irá pedir permissão para outlook.cloud.microsoft.mcas.ms."
+  },
+  "optionsMcasToggle": {
+    "message": "Ativar o suporte do Outlook através do proxy do MCAS"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "Suporte do MCAS ativado"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "Suporte do MCAS desativado"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "Permissão não concedida"
+  },
+  "optionsStatusMcasError": {
+    "message": "Não foi possível atualizar o suporte do MCAS"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "Utiliza uma conta escolar ou profissional? Se o endereço do Outlook terminar em .mcas.ms, a sua organização utiliza um proxy de segurança. Ative o suporte de proxy na secção «Suporte do Defender for Cloud Apps (MCAS)» abaixo."
+  },
+  "popupMcasBannerText": {
+    "message": "A sua organização parece utilizar um proxy de segurança para o Outlook (endereço terminado em .mcas.ms). Ative o suporte de proxy para que o distintivo funcione."
+  },
+  "popupMcasEnableButton": {
+    "message": "Ativar suporte de proxy"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "Suporte de proxy ativado. Recarregue o separador do Outlook."
+  }
+}

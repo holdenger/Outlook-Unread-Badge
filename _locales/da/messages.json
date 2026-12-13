@@ -1,0 +1,218 @@
+{
+  "extName": {
+    "message": "Unread Badge for Outlook"
+  },
+  "extDescription": {
+    "message": "Viser antallet af ulæste mails på ikonet for den installerede Outlook-webapp og i fanens titel."
+  },
+  "independenceNotice": {
+    "message": "Denne uafhængige udvidelse er ikke tilknyttet eller godkendt af Microsoft."
+  },
+  "popupQuickSettings": {
+    "message": "Hurtige indstillinger"
+  },
+  "popupOpenSettings": {
+    "message": "Administrer regler og indstillinger"
+  },
+  "optionsTitle": {
+    "message": "Unread Badge for Outlook – Indstillinger"
+  },
+  "optionsDisclaimerHeading": {
+    "message": "Bemærk"
+  },
+  "optionsDisclaimerText": {
+    "message": "Kun mapper under Favoritter tæller med. Dine egne regler for at medtage eller udelade mapper gælder også kun for mapper under Favoritter."
+  },
+  "optionsTitleCounterHeading": {
+    "message": "Tæller i titlen"
+  },
+  "optionsTitleCounterDescription": {
+    "message": "Vis antallet af ulæste mails i Outlooks sidetitel, f.eks. (2) Mail – …"
+  },
+  "optionsShowUnreadInPageTitle": {
+    "message": "Vis antallet af ulæste mails i sidetitlen"
+  },
+  "optionsAppBadgeHeading": {
+    "message": "Badge på appikonet"
+  },
+  "optionsAppBadgeDescription": {
+    "message": "Vis antallet af ulæste mails på ikonet for Outlook-webappen. Funktionen er som standard slået til."
+  },
+  "optionsShowUnreadOnAppIcon": {
+    "message": "Vis antallet af ulæste mails på appikonet"
+  },
+  "optionsBuiltInExclusionsHeading": {
+    "message": "Standardudeladelser"
+  },
+  "optionsBuiltInExclusionsDescription": {
+    "message": "Når en regel er slået til, tæller mapper af den type ikke med. Du kan slå hver regel fra separat. Reglerne virker på tværs af sprog."
+  },
+  "optionsCustomRulesHeading": {
+    "message": "Egne mapperegler"
+  },
+  "optionsCustomRulesDescription": {
+    "message": "Angiv det nøjagtige navn på en mappe under Favoritter, og vælg, om den skal medtages eller udelades. En regel om at medtage en mappe tilsidesætter kun standardudeladelsen for netop det navn. Der skelnes mellem accenter, men ikke mellem store og små bogstaver."
+  },
+  "optionsDiagnosticsHeading": {
+    "message": "Diagnosticering"
+  },
+  "optionsDiagnosticsDescription": {
+    "message": "Aktuelle indstillinger og lagerstatus."
+  },
+  "optionsDiagExtensionId": {
+    "message": "Udvidelses-id"
+  },
+  "optionsDiagSettingsVersion": {
+    "message": "Version af indstillingsskemaet"
+  },
+  "optionsDiagStorageBackend": {
+    "message": "Lagertype"
+  },
+  "optionsDiagLastSyncWrite": {
+    "message": "Senest gemt i det synkroniserede lager"
+  },
+  "optionsDiagSettingsHash": {
+    "message": "Hashværdi for indstillinger"
+  },
+  "optionsDiagNever": {
+    "message": "Aldrig"
+  },
+  "optionsSyncFallbackWarning": {
+    "message": "Kunne ikke gemme i det synkroniserede lager. Der bruges lokalt lager i stedet."
+  },
+  "optionsResetHeading": {
+    "message": "Nulstil"
+  },
+  "optionsResetDescription": {
+    "message": "Gendan alle udvidelsens standardindstillinger."
+  },
+  "optionsResetButton": {
+    "message": "Gendan standardindstillinger"
+  },
+  "optionsFolderNameLabel": {
+    "message": "Mappenavn"
+  },
+  "optionsFolderNamePlaceholder": {
+    "message": "F.eks. Sikkerhedskopi"
+  },
+  "optionsActionLabel": {
+    "message": "Handling"
+  },
+  "optionsModeExclude": {
+    "message": "Udelad"
+  },
+  "optionsModeInclude": {
+    "message": "Medtag"
+  },
+  "optionsAddRule": {
+    "message": "Tilføj regel"
+  },
+  "optionsRemoveRule": {
+    "message": "Fjern"
+  },
+  "optionsNoCustomRules": {
+    "message": "Du har endnu ikke tilføjet egne regler."
+  },
+  "optionsBuiltInRuleDrafts": {
+    "message": "Kladder"
+  },
+  "optionsBuiltInRuleDeleted": {
+    "message": "Slettet post"
+  },
+  "optionsBuiltInRuleJunk": {
+    "message": "Uønsket mail"
+  },
+  "optionsBuiltInRuleSent": {
+    "message": "Sendt post"
+  },
+  "optionsBuiltInRuleArchive": {
+    "message": "Arkiv"
+  },
+  "optionsAriaBuiltInExclusionEnabled": {
+    "message": "Udeladelse af $1 er slået til",
+    "placeholders": {
+      "folder": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsAriaCustomRuleEnabled": {
+    "message": "Egen regel for $1 er slået til",
+    "placeholders": {
+      "rule": {
+        "content": "$1"
+      }
+    }
+  },
+  "ariaExtensionVersion": {
+    "message": "Udvidelsens version"
+  },
+  "versionLabel": {
+    "message": "Version $1",
+    "placeholders": {
+      "version": {
+        "content": "$1"
+      }
+    }
+  },
+  "optionsStatusBuiltInUpdated": {
+    "message": "Standardreglen er opdateret"
+  },
+  "optionsStatusRuleUpdated": {
+    "message": "Reglen er opdateret"
+  },
+  "optionsStatusRuleRemoved": {
+    "message": "Reglen er fjernet"
+  },
+  "optionsStatusRuleAdded": {
+    "message": "Reglen er tilføjet"
+  },
+  "optionsStatusTitleCounterUpdated": {
+    "message": "Indstillingen for tælleren i titlen er opdateret"
+  },
+  "optionsStatusAppBadgeUpdated": {
+    "message": "Indstillingen for badget på appikonet er opdateret"
+  },
+  "optionsStatusResetCompleted": {
+    "message": "Standardindstillingerne er gendannet"
+  },
+  "optionsStatusLoadFailed": {
+    "message": "Kunne ikke indlæse indstillingerne"
+  },
+  "optionsHeaderDescription": {
+    "message": "Tæller ulæste mails under Favoritter og viser det samlede antal på appikonet og i sidetitlen."
+  },
+  "optionsMcasHeading": {
+    "message": "Understøttelse af Defender for Cloud Apps (MCAS)"
+  },
+  "optionsMcasDescription": {
+    "message": "Slå denne indstilling til, hvis din organisation bruger Outlook via Microsoft Defender for Cloud Apps (adressen slutter på .mcas.ms). Browseren beder kun om adgang til outlook.cloud.microsoft.mcas.ms."
+  },
+  "optionsMcasToggle": {
+    "message": "Understøt Outlook via MCAS-proxyen"
+  },
+  "optionsStatusMcasEnabled": {
+    "message": "MCAS-understøttelse er slået til"
+  },
+  "optionsStatusMcasDisabled": {
+    "message": "MCAS-understøttelse er slået fra"
+  },
+  "optionsStatusMcasPermissionDenied": {
+    "message": "Der blev ikke givet tilladelse"
+  },
+  "optionsStatusMcasError": {
+    "message": "Kunne ikke opdatere MCAS-understøttelsen"
+  },
+  "optionsDisclaimerMcasHint": {
+    "message": "Bruger du en arbejds- eller skolekonto? Hvis Outlook-adressen slutter på .mcas.ms, bruger din organisation en sikkerhedsproxy. Slå proxyunderstøttelse til under “Understøttelse af Defender for Cloud Apps (MCAS)” nedenfor."
+  },
+  "popupMcasBannerText": {
+    "message": "Din organisation ser ud til at bruge en sikkerhedsproxy til Outlook (adressen slutter på .mcas.ms). Slå proxyunderstøttelse til for at få vist badget."
+  },
+  "popupMcasEnableButton": {
+    "message": "Slå proxyunderstøttelse til"
+  },
+  "popupMcasEnabledConfirmation": {
+    "message": "Proxyunderstøttelse er slået til. Genindlæs fanen med Outlook."
+  }
+}
