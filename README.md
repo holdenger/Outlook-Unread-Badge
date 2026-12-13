@@ -1,6 +1,12 @@
 # Unread Badge for Outlook
 
-This independent Chromium extension counts unread messages in Microsoft Outlook on the web (`outlook.office.com` / `outlook.live.com` / `outlook.cloud.microsoft`) and shows the count in the tab title and on the installed web app icon. Work accounts routed through Microsoft Defender for Cloud Apps (`outlook.cloud.microsoft.mcas.ms`) are supported via an opt-in setting.
+See your unread message count on the Outlook web app icon in the macOS Dock or Windows taskbar. You can also show the count in the browser tab title.
+
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/unread-badge-for-outlook/fhihdgijeabahjcejipbolidghcckjop)** · **[Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/unread-badge-for-outlook/cdmjiaadlfcfhkldbjjoikeihgbmeffg)**
+
+To see the badge, install Outlook on the web as an app (PWA) and keep it open. On Windows, turn on the app icon badge in the extension’s quick settings.
+
+The extension supports `outlook.office.com`, `outlook.live.com` and `outlook.cloud.microsoft`. If your organization uses `outlook.cloud.microsoft.mcas.ms`, [enable proxy support](#work-accounts-behind-defender-for-cloud-apps-mcas).
 
 This extension is not affiliated with or endorsed by Microsoft. Microsoft and Outlook are trademarks of the Microsoft group of companies.
 
@@ -57,8 +63,6 @@ After updating an unpacked copy, click **Reload** on the **Unread Badge for Outl
 | macOS Dock | Windows taskbar |
 | --- | --- |
 | ![Outlook web app with a badge showing three unread messages in the Dock](screenshots/macos-dock.png) | ![Outlook web app with a badge showing six unread messages on the taskbar](screenshots/windows-taskbar.png) |
-
-On Windows, turn on the app icon badge in quick settings to see the count on the taskbar.
 
 ![Quick settings for the tab title and app icon](screenshots/quick-settings.png)
 
